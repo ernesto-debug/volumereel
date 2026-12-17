@@ -1,0 +1,432 @@
+[
+ {
+  "name": "Praktika",
+  "full": "Praktika, AI Language Tutor",
+  "niche": "Education",
+  "revenue": 4583333,
+  "checked": "2026-11",
+  "source": "https://www.arr.club/signal/praktika-hit-55m-arr-profitable",
+  "icon": "1624701477.jpg",
+  "store": "https://apps.apple.com/us/app/praktika-ai-language-tutor/id1624701477"
+ },
+ {
+  "name": "ChatOn AI",
+  "full": "ChatOn AI - Chat Bot Assistant",
+  "niche": "Productivity",
+  "revenue": 2000000,
+  "checked": "2026-12",
+  "source": "https://appsprint.app/chaton-ai-chat-bot-assistant-monthly-downloads",
+  "icon": "1661308505.jpg",
+  "store": "https://apps.apple.com/us/app/chaton-ai-chat-bot-assistant/id1661308505"
+ },
+ {
+  "name": "status",
+  "full": "status - sims but social media",
+  "niche": "Entertainment",
+  "revenue": 1700000,
+  "checked": "2026-12",
+  "source": "https://screensdesign.com/discover/apps/status-sims-but-social-media/",
+  "icon": "6596771144.jpg",
+  "store": "https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+ },
+ {
+  "name": "Foodvisor",
+  "full": "Foodvisor - AI Calorie Counter",
+  "niche": "Health & Fitness",
+  "revenue": 1400000,
+  "checked": "2026-12",
+  "source": "https://screensdesign.com/apps/foodvisor-calorie-counter/",
+  "icon": "1064020872.jpg",
+  "store": "https://apps.apple.com/us/app/foodvisor-ai-calorie-counter/id1064020872"
+ },
+ {
+  "name": "Hevy",
+  "full": "Hevy - Workout Tracker Gym Log",
+  "niche": "Health & Fitness",
+  "revenue": 1000000,
+  "checked": "2026-12",
+  "source": "https://app.sensortower.com/overview/1458862350",
+  "icon": "1458862350.jpg",
+  "store": "https://apps.apple.com/us/app/hevy-workout-tracker-gym-log/id1458862350"
+ },
+ {
+  "name": "Lively",
+  "full": "Lively - Period Tracker, Cycle",
+  "niche": "Health & Fitness",
+  "revenue": 715700,
+  "checked": "2026-12",
+  "source": "https://screensdesign.com/apps/lively-cycle-period-tracker/",
+  "icon": "6447674634.jpg",
+  "store": "https://apps.apple.com/us/app/lively-period-tracker-cycle/id6447674634"
+ },
+ {
+  "name": "NGL",
+  "full": "NGL: ask me anything",
+  "niche": "Lifestyle",
+  "revenue": 498300,
+  "checked": "2026-12",
+  "source": "https://screensdesign.com/apps/ngl-ask-me-anything/",
+  "icon": "1596550932.jpg",
+  "store": "https://apps.apple.com/us/app/ngl-ask-me-anything/id1596550932"
+ },
+ {
+  "name": "Locket Widget",
+  "full": "Locket Widget",
+  "niche": "Social Networking",
+  "revenue": 400000,
+  "checked": "2026-10",
+  "source": null,
+  "icon": "1600525061.jpg",
+  "store": "https://apps.apple.com/us/app/locket-widget/id1600525061"
+ },
+ {
+  "name": "Couple Joy",
+  "full": "Couple Joy - Relationship App",
+  "niche": "Lifestyle",
+  "revenue": 203100,
+  "checked": "2026-12",
+  "source": "https://screensdesign.com/apps/couple-joy-relationship-app/",
+  "icon": "1624758651.jpg",
+  "store": "https://apps.apple.com/us/app/couple-joy-relationship-app/id1624758651"
+ },
+ {
+  "name": "Musa",
+  "full": "Musa: Period & Self-Care Pet",
+  "niche": "Health & Fitness",
+  "revenue": 151900,
+  "checked": "2026-12",
+  "source": "https://screensdesign.com/discover/apps/musa-period-pregnancy/",
+  "icon": "6504586102.jpg",
+  "store": "https://apps.apple.com/us/app/musa-period-pregnancy/id6504586102"
+ },
+ {
+  "name": "nomadtable",
+  "full": "nomadtable: travel friends",
+  "niche": "Travel",
+  "revenue": 140000,
+  "checked": "2026-09",
+  "source": "https://www.starterstory.com/businesses/nomadtable/revenue",
+  "icon": "6736921913.jpg",
+  "store": "https://apps.apple.com/us/app/nomadtable-travel-friends/id6736921913"
+ },
+ {
+  "name": "Widgetable",
+  "full": "Widgetable: Besties & Couples",
+  "niche": "Social Networking",
+  "revenue": 126000,
+  "checked": "2026-12",
+  "source": "https://screensdesign.com/apps/widgetable-besties-couples/",
+  "icon": "1641107226.jpg",
+  "store": "https://apps.apple.com/us/app/widgetable-bff-on-your-screen/id1641107226"
+ },
+ {
+  "name": "Focus Town",
+  "full": "Focus Town: Study With Friends",
+  "niche": "Productivity",
+  "revenue": 91100,
+  "checked": "2026-12",
+  "source": "https://screensdesign.com/apps/focustown-pomodoro-timer/",
+  "icon": "6758457625.jpg",
+  "store": "https://apps.apple.com/us/app/focustown-pomodoro-timer/id6758457625"
+ },
+ {
+  "name": "Candle",
+  "full": "Candle: Couples & Relationship",
+  "niche": "Lifestyle",
+  "revenue": 86000,
+  "checked": "2026-12",
+  "source": "https://screensdesign.com/apps/candle-couples-relationship/",
+  "icon": "6743355635.jpg",
+  "store": "https://apps.apple.com/us/app/candle-couples-relationship/id6743355635"
+ },
+ {
+  "name": "Retro",
+  "full": "Retro, Photos with Friends",
+  "niche": "Photo & Video",
+  "revenue": 50000,
+  "checked": "2026-06",
+  "source": null,
+  "icon": "6443709020.jpg",
+  "store": "https://apps.apple.com/us/app/retro-photos-with-friends/id6443709020"
+ },
+ {
+  "name": "Roamy",
+  "full": "Roamy: Save Spot & Plan Trips",
+  "niche": "Travel",
+  "revenue": 49600,
+  "checked": "2026-12",
+  "source": "https://screensdesign.com/apps/roamy-save-spot-plan-trips/",
+  "icon": null,
+  "store": null
+ },
+ {
+  "name": "Amora",
+  "full": "Amora: A Hint of Your Soulmate",
+  "niche": "Lifestyle",
+  "revenue": 38700,
+  "checked": "2026-12",
+  "source": "https://screensdesign.com/discover/apps/amora-a-hint-of-your-soulmate/",
+  "icon": "6748601088.jpg",
+  "store": "https://apps.apple.com/us/app/amora-a-hint-of-your-soulmate/id6748601088"
+ },
+ {
+  "name": "Couple360",
+  "full": "Couple360-Relationship App",
+  "niche": "Lifestyle",
+  "revenue": 20000,
+  "checked": "2026-09",
+  "source": null,
+  "icon": "6753863312.jpg",
+  "store": "https://apps.apple.com/us/app/couple360-relationship-app/id6753863312"
+ },
+ {
+  "name": "Zest",
+  "full": "Zest: Meal Planner & Helper",
+  "niche": "Food & Drink",
+  "revenue": 16300,
+  "checked": "2026-12",
+  "source": "https://screensdesign.com/apps/zest-cooking/",
+  "icon": null,
+  "store": null
+ },
+ {
+  "name": "Loverzz",
+  "full": "Loverzz: Couples App & Widgets",
+  "niche": "Lifestyle",
+  "revenue": 10000,
+  "checked": "2026-06",
+  "source": null,
+  "icon": "6744887601.jpg",
+  "store": "https://apps.apple.com/us/app/loverzz-couples-app-widgets/id6744887601"
+ },
+ {
+  "name": "Alta Daily",
+  "full": "Alta Daily: Digital AI Closet",
+  "niche": "Lifestyle",
+  "revenue": null,
+  "checked": null,
+  "source": null,
+  "icon": "6481705400.jpg",
+  "store": "https://apps.apple.com/us/app/alta-daily-digital-ai-closet/id6481705400"
+ },
+ {
+  "name": "Atlas Photo",
+  "full": "Atlas Photo, Spot Finder",
+  "niche": "Photo & Video",
+  "revenue": null,
+  "checked": null,
+  "source": null,
+  "icon": "6751760948.jpg",
+  "store": "https://apps.apple.com/us/app/atlas-photo-photo-companion/id6751760948"
+ },
+ {
+  "name": "Bump",
+  "full": "Bump - hang with friends IRL",
+  "niche": "Social Networking",
+  "revenue": 100000,
+  "checked": "2026-12",
+  "source": null,
+  "icon": "6471519217.jpg",
+  "store": "https://apps.apple.com/us/app/bump-real-life-is-happening/id6471519217"
+ },
+ {
+  "name": "Clove",
+  "full": "Clove: Import & Share Recipes",
+  "niche": "Food & Drink",
+  "revenue": null,
+  "checked": null,
+  "source": null,
+  "icon": "6741995783.jpg",
+  "store": "https://apps.apple.com/us/app/clove-import-share-recipes/id6741995783"
+ },
+ {
+  "name": "Coursicle",
+  "full": "Coursicle",
+  "niche": "Education",
+  "revenue": null,
+  "checked": null,
+  "source": null,
+  "icon": "1187418307.jpg",
+  "store": "https://apps.apple.com/us/app/coursicle/id1187418307"
+ },
+ {
+  "name": "DealSeek",
+  "full": "DealSeek: Coupons & Discounts",
+  "niche": "Shopping",
+  "revenue": null,
+  "checked": null,
+  "source": null,
+  "icon": "6745274862.jpg",
+  "store": "https://apps.apple.com/us/app/dealseek-coupons-discounts/id6745274862"
+ },
+ {
+  "name": "Erly",
+  "full": "Erly: Wake Up Early",
+  "niche": "Health & Fitness",
+  "revenue": null,
+  "checked": null,
+  "source": null,
+  "icon": "6751428380.jpg",
+  "store": "https://apps.apple.com/us/app/erly-wake-up-early/id6751428380"
+ },
+ {
+  "name": "Globi",
+  "full": "Globi: Find Friends, Community",
+  "niche": "Social Networking",
+  "revenue": null,
+  "checked": null,
+  "source": null,
+  "icon": "6747649252.jpg",
+  "store": "https://apps.apple.com/us/app/globi-dating-community/id6747649252"
+ },
+ {
+  "name": "GoTall",
+  "full": "GoTall - Height Predictor",
+  "niche": "Health & Fitness",
+  "revenue": null,
+  "checked": null,
+  "source": null,
+  "icon": "6747467975.jpg",
+  "store": "https://apps.apple.com/us/app/gotall-height-predictor/id6747467975"
+ },
+ {
+  "name": "Gymdex",
+  "full": "Gymdex: Share Workouts",
+  "niche": "Health & Fitness",
+  "revenue": null,
+  "checked": null,
+  "source": null,
+  "icon": "6755528780.jpg",
+  "store": "https://apps.apple.com/us/app/gymdex-workout-gym-planner/id6755528780"
+ },
+ {
+  "name": "Hoppy Dating",
+  "full": "Hoppy Dating: Invite Only",
+  "niche": "Lifestyle",
+  "revenue": null,
+  "checked": null,
+  "source": null,
+  "icon": "6474540777.jpg",
+  "store": "https://apps.apple.com/us/app/hoppy-date-like-a-human/id6474540777"
+ },
+ {
+  "name": "ISSEN",
+  "full": "ISSEN - Voice Tutor",
+  "niche": "Education",
+  "revenue": null,
+  "checked": null,
+  "source": null,
+  "icon": "6739271539.jpg",
+  "store": "https://apps.apple.com/us/app/issen-ai-voice-language-tutor/id6739271539"
+ },
+ {
+  "name": "Kalo",
+  "full": "Kalo - AI Calorie Tracking",
+  "niche": "Health & Fitness",
+  "revenue": null,
+  "checked": null,
+  "source": null,
+  "icon": "6746720072.jpg",
+  "store": "https://apps.apple.com/us/app/kalo-ai-calorie-tracking/id6746720072"
+ },
+ {
+  "name": "Koupon",
+  "full": "Koupon: Real Deals & Codes",
+  "niche": "Shopping",
+  "revenue": null,
+  "checked": null,
+  "source": null,
+  "icon": "6472232952.jpg",
+  "store": "https://apps.apple.com/us/app/koupon-promo-codes-deals/id6472232952"
+ },
+ {
+  "name": "LingoTok",
+  "full": "LingoTok - AI Language Tutor",
+  "niche": "Education",
+  "revenue": null,
+  "checked": null,
+  "source": null,
+  "icon": "6739009137.jpg",
+  "store": "https://apps.apple.com/us/app/lingotok-ai-language-tutor/id6739009137"
+ },
+ {
+  "name": "Lotus Health",
+  "full": "Lotus Health",
+  "niche": "Medical",
+  "revenue": null,
+  "checked": null,
+  "source": null,
+  "icon": "6736791154.jpg",
+  "store": "https://apps.apple.com/us/app/lotus-health-ai/id6736791154"
+ },
+ {
+  "name": "Lovora",
+  "full": "Lovora: Couples & Relationship",
+  "niche": "Lifestyle",
+  "revenue": null,
+  "checked": null,
+  "source": null,
+  "icon": "6746055334.jpg",
+  "store": "https://apps.apple.com/us/app/lovora-couple-games-widgets/id6746055334"
+ },
+ {
+  "name": "Mellow",
+  "full": "Mellow: Live Talk & Connect",
+  "niche": "Music",
+  "revenue": null,
+  "checked": null,
+  "source": null,
+  "icon": null,
+  "store": null
+ },
+ {
+  "name": "Music Stats for Spotify Song",
+  "full": "Music Stats for Spotify Song",
+  "niche": "Music",
+  "revenue": null,
+  "checked": null,
+  "source": null,
+  "icon": "1526912392.jpg",
+  "store": "https://apps.apple.com/us/app/stats-fm-for-spotify-music-app/id1526912392"
+ },
+ {
+  "name": "My Cycle",
+  "full": "My Cycle ؜",
+  "niche": "Health & Fitness",
+  "revenue": null,
+  "checked": null,
+  "source": null,
+  "icon": "1459096552.jpg",
+  "store": "https://apps.apple.com/us/app/my-cycle-period-tracker/id1459096552"
+ },
+ {
+  "name": "Partiful",
+  "full": "Partiful Invites",
+  "niche": "Lifestyle",
+  "revenue": null,
+  "checked": null,
+  "source": null,
+  "icon": "1662982304.jpg",
+  "store": "https://apps.apple.com/us/app/partiful-party-invite-maker/id1662982304"
+ },
+ {
+  "name": "Thea",
+  "full": "Thea - Start Your Glowup",
+  "niche": "Health & Fitness",
+  "revenue": null,
+  "checked": null,
+  "source": null,
+  "icon": null,
+  "store": null
+ },
+ {
+  "name": "yope",
+  "full": "yope: friends-only pics",
+  "niche": "Lifestyle",
+  "revenue": null,
+  "checked": null,
+  "source": null,
+  "icon": "1600195477.jpg",
+  "store": "https://apps.apple.com/us/app/yope-friends-only-photos/id1600195477"
+ }
+]

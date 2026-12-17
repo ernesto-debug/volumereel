@@ -1,0 +1,168 @@
+{
+  "pairs": [
+    {
+      "slug": "skylar-026",
+      "reaction": "skylar-shock-026",
+      "persona": "Skylar",
+      "emotion": "Shock",
+      "creator": "shays.pregnancy",
+      "views": 1866832,
+      "app": "Musa",
+      "url": "https://www.tiktok.com/@shays.pregnancy/video/7646606925823495437"
+    },
+    {
+      "slug": "mina-022",
+      "reaction": "mina-shock-022",
+      "persona": "Mina",
+      "emotion": "Shock",
+      "creator": "brit.pregnancy",
+      "views": 860928,
+      "app": "Musa",
+      "url": "https://www.tiktok.com/@brit.pregnancy/video/7641092884820725000"
+    },
+    {
+      "slug": "nia-026",
+      "reaction": "nia-shock-026",
+      "persona": "Nia",
+      "emotion": "Shock",
+      "creator": "pau.hormones",
+      "views": 547614,
+      "app": "Musa",
+      "url": "https://www.tiktok.com/@pau.hormones/video/7650708141012716831"
+    },
+    {
+      "slug": "anaya-026",
+      "reaction": "anaya-shock-026",
+      "persona": "Anaya",
+      "emotion": "Shock",
+      "creator": "flavia.hormonios",
+      "views": 334798,
+      "app": "Musa",
+      "url": "https://www.tiktok.com/@flavia.hormonios/video/7576295362500054279"
+    },
+    {
+      "slug": "skylar-019",
+      "reaction": "skylar-laugh-019",
+      "persona": "Skylar",
+      "emotion": "Laugh",
+      "creator": "themodelnomad",
+      "views": 297571,
+      "app": "nomadtable",
+      "url": "https://www.tiktok.com/@themodelnomad/video/7584839850671623455"
+    }
+  ],
+  "viral": [
+    {
+      "id": "361d1123",
+      "creator": "withlove.juan",
+      "views": 3090966,
+      "app": "Couple360",
+      "url": "https://www.tiktok.com/@withlove.juan/video/7599114152816299282",
+      "platform": "tiktok"
+    },
+    {
+      "id": "a94582ae",
+      "creator": "juanycande_",
+      "views": 2194491,
+      "app": "Couple360",
+      "url": "https://www.tiktok.com/@juanycande_/video/7610299134683237650",
+      "platform": "tiktok"
+    },
+    {
+      "id": "7b6a3ee1",
+      "creator": "shays.pregnancy",
+      "views": 1866832,
+      "app": "Musa",
+      "url": "https://www.tiktok.com/@shays.pregnancy/video/7646606925823495437",
+      "platform": "tiktok"
+    },
+    {
+      "id": "b312a56e",
+      "creator": "italianoconsophie",
+      "views": 1551139,
+      "app": "Pingo AI",
+      "url": "https://www.instagram.com/reel/DX5RX5ygJkA/",
+      "platform": "instagram"
+    },
+    {
+      "id": "0e3f8f0b",
+      "creator": "manuslearningpath",
+      "views": 1272074,
+      "app": "Airlearn",
+      "url": "https://www.tiktok.com/@manuslearningpath/video/7650147419123879201",
+      "platform": "tiktok"
+    },
+    {
+      "id": "5fe13b9f",
+      "creator": "travellinghibby",
+      "views": 1026466,
+      "app": "nomadtable",
+      "url": "https://www.tiktok.com/@travellinghibby/video/7617263610305334548",
+      "platform": "tiktok"
+    },
+    {
+      "id": "65506a33",
+      "creator": "linds.learns.fren",
+      "views": 1000668,
+      "app": "LingoTok",
+      "url": "https://www.tiktok.com/@linds.learns.fren/video/7555674235000114487",
+      "platform": "tiktok"
+    },
+    {
+      "id": "0c69cd44",
+      "creator": "jen.cycletips",
+      "views": 922067,
+      "app": "Musa",
+      "url": "https://www.tiktok.com/@jen.cycletips/video/7596053634807336205",
+      "platform": "tiktok"
+    },
+    {
+      "id": "e26ff684",
+      "creator": "howtosaynihao",
+      "views": 825629,
+      "app": "Pingo AI",
+      "url": "https://www.tiktok.com/@howtosaynihao/video/7602319585345375508",
+      "platform": "tiktok"
+    },
+    {
+      "id": "8e6550c8",
+      "creator": "mic.check222",
+      "views": 747046,
+      "app": "Partiful",
+      "url": "https://www.tiktok.com/@mic.check222/video/7635293346046496013",
+      "platform": "tiktok"
+    },
+    {
+      "id": "0294005b",
+      "creator": "recipeswith_liv",
+      "views": 730753,
+      "app": "Zest",
+      "url": "https://www.tiktok.com/@recipeswith_liv/video/7604630270762962190",
+      "platform": "tiktok"
+    },
+    {
+      "id": "eb48c755",
+      "creator": "issysolotravels",
+      "views": 484000,
+      "app": "nomadtable",
+      "url": "https://www.instagram.com/reel/DY2Cj_4hzgX/",
+      "platform": "instagram"
+    },
+    {
+      "id": "9b9f927b",
+      "creator": "elitheguitarist",
+      "views": 450897,
+      "app": "Strum",
+      "url": "https://www.tiktok.com/@elitheguitarist/video/7634349073314893086",
+      "platform": "tiktok"
+    },
+    {
+      "id": "140926d3",
+      "creator": "josisolotravel",
+      "views": 334090,
+      "app": "nomadtable",
+      "url": "https://www.tiktok.com/@josisolotravel/video/7600740154558483733",
+      "platform": "tiktok"
+    }
+  ]
+}

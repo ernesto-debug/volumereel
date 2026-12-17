@@ -1,0 +1,6750 @@
+{
+ "361d1123": {
+  "emotion": "shock",
+  "gender": "man",
+  "does": "hand over mouth, eyes wide",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "a94582ae": {
+  "emotion": "shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes dart, squints",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "7b6a3ee1": {
+  "emotion": "shock",
+  "gender": "woman",
+  "does": "jaw dropped, brows furrowed, glasses",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "0c69cd44": {
+  "emotion": "shock",
+  "gender": "woman",
+  "does": "blank stare, then hand over mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "90bc357c": {
+  "emotion": "shock",
+  "gender": "woman",
+  "does": "eyes go wide, then close, lips pursed",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "8e6550c8": {
+  "emotion": "confused",
+  "gender": "woman",
+  "does": "frowns, scratches head, waves hand",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "5de1f7fb": {
+  "emotion": "shock",
+  "gender": "woman",
+  "does": "gasps, both hands over mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "d29d521d": {
+  "emotion": "shock",
+  "gender": "woman",
+  "does": "hand on head, eyes wide, then shut",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "937991e5": {
+  "emotion": "laugh",
+  "gender": "woman",
+  "does": "covers mouth, then smirks",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "e0cd2d60": {
+  "emotion": "confused",
+  "gender": "woman",
+  "does": "jaw drops, then squints, frowns",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "4ce0fe60": {
+  "emotion": "shock",
+  "gender": "woman",
+  "does": "gasps, covers mouth, laughs",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "4719acc3": {
+  "emotion": "shock",
+  "gender": "woman",
+  "does": "eyes wide, hand to nose and mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "66bb93d8": {
+  "emotion": "shock",
+  "gender": "woman",
+  "does": "worried stare, turns away open mouthed",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "607019a8": {
+  "emotion": "shock",
+  "gender": "woman",
+  "does": "stares, then covers mouth, eyes wide",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "1636d9e2": {
+  "emotion": "shock",
+  "gender": "woman",
+  "does": "pouts, covers mouth, eyes wide, grimaces",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "66dbc1f1": {
+  "emotion": "shock",
+  "gender": "woman",
+  "does": "waves hand, grins, covers mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "a588b567": {
+  "emotion": "shock",
+  "gender": "man",
+  "does": "frowns, mouth hangs open",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "c16cc483": {
+  "emotion": "crying",
+  "gender": "woman",
+  "does": "hand to ear, side eye, covers face laughing",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "75fc347e": {
+  "emotion": "shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "a49e891a": {
+  "emotion": "bored",
+  "gender": "woman",
+  "does": "chin on fist, pouts, eyes close",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "3aa439d1": {
+  "emotion": "shock",
+  "gender": "woman",
+  "does": "looks aside, then covers mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "176b0bb5": {
+  "emotion": "shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "768cffd3": {
+  "emotion": "confused",
+  "gender": "woman",
+  "does": "mouth open, then covers mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "5d320eed": {
+  "emotion": "shock",
+  "gender": "man",
+  "does": "squints, blinks slowly, stunned",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "f8ae61ee": {
+  "emotion": "shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "5d18ab1c": {
+  "emotion": "shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "3438d8d7": {
+  "emotion": "confused",
+  "gender": "woman",
+  "does": "frowns, taps temple, waves finger",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "b9730da0": {
+  "emotion": "laugh",
+  "gender": "woman",
+  "does": "mouth drops open, then covers mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "9eb18298": {
+  "emotion": "shock",
+  "gender": "woman",
+  "does": "mouth in an O, eyes wide, frowns",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "383afe55": {
+  "emotion": "shock",
+  "gender": "woman",
+  "does": "side eye, jaw drops, covers mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "9c6472ef": {
+  "emotion": "happy",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide, smiles",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "1a5e6437": {
+  "emotion": "bored",
+  "gender": "woman",
+  "does": "squints, frowns, then picks teeth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "7aef3f61": {
+  "emotion": "shock",
+  "gender": "woman",
+  "does": "gasps, hand on chin, covers mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "51845cb2": {
+  "emotion": "shock",
+  "gender": "woman",
+  "does": "hand over mouth, leans in",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "7a8bba52": {
+  "emotion": "bored",
+  "gender": "woman",
+  "does": "frowns down at camera",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "0d2e081b": {
+  "emotion": "shock",
+  "gender": "woman",
+  "does": "covers mouth, then laughs",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "edec91af": {
+  "emotion": "laugh",
+  "gender": "woman",
+  "does": "laughing hard, hand on forehead",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "9abf22dd": {
+  "emotion": "happy",
+  "gender": "woman",
+  "does": "waves hand, covers face smiling",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "061db444": {
+  "emotion": "Surprise",
+  "gender": "man",
+  "does": "covers mouth, leans in smirking",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "ee1f0407": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "eyes dart, big awkward grimace",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "630d5997": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, looks sideways",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "733ffa0d": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "frowns, then covers mouth, eyes wide",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "9eac7fea": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "finger on lip, then big grin",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "a8dd6f49": {
+  "emotion": "Excited",
+  "gender": "woman",
+  "does": "mouth open, laughs, covers mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "10e6ec3d": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "frowns, side eye, hand over mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "4e8f0c32": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "eyes wide, mouth wide open, pulls back",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "31d47f5c": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw drops and stays open",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "3835c60f": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "lifts sunglasses, mouth open, looks aside",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "bfa390ef": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "grimaces, then breaks into laugh",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "fdf76545": {
+  "emotion": "Crying",
+  "gender": "woman",
+  "does": "cry face, mouth wide open",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "300a6242": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "pouts, covers mouth, eyes wide, grimaces",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "0efad74a": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "side eye, raised brow, smirk",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "4c7bfeea": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "finger at temple, wide eyed stare",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "536e57f9": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "mouth open, frowns, covers mouth laughing",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "a92ca48c": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "blinks, puts hand on forehead",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "20e14257": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "fc90ea55": {
+  "emotion": "Shock",
+  "gender": "man",
+  "does": "mouth hangs open, brows up",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "515485d9": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "hand on forehead, eyes shut, raised brow",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "7b43b666": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "looks down, wide stare, covers mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "ff6f42d1": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "ccfebda1": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "side eye, hand over mouth, blank stare",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "ce3ff868": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "wide eyes, lips part, then frowns",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "1bc2594d": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw open, looks down shirt, looks up",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "6b432517": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw dropped, eyes wide, held",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "bb198d48": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "sips drink, side eye, laughs",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "eb26b2f6": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "chin on hand, smirks, laughs",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "e45c8fa9": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand on cheek, gasps, covers mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "a1b078b7": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "eyes wide, then hand over mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "89fba4dd": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "hand on forehead, looks down, then up",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "f7fb43a7": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "hand at temple, lips part, side eye",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "5dc3b816": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "hand on cheek, sad pout",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "0ec17a90": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "hand on forehead, brows furrowed",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "70873115": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "pursed lips, eyes dart sideways",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "2475ef35": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "squints and scrunches face",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "cce85138": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "hand on cheek, looks up",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "4b7cc519": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "1f058690": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "eyes wide, then side glance",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "00933be8": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw drops, brows furrow",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "6e1dd315": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "hand on forehead, looks up",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "9d981200": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes dart",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "2057369a": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "squints, hand at chin",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "591cec1e": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "side eye, then covers mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "33e48a16": {
+  "emotion": "Disgust",
+  "gender": "woman",
+  "does": "scowls at phone, then camera",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "48617320": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "laughs, hides behind phone",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "81ffc8b9": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "covers mouth, then laughs",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "f76df20f": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "wide eyes, leans in",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "b3bbb6d4": {
+  "emotion": "Shock",
+  "gender": "man",
+  "does": "pressed lips, then covers mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "d0c0a839": {
+  "emotion": "Disgust",
+  "gender": "man",
+  "does": "winces at phone, then laughs",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "7b00c0c3": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "hand on forehead, laughing",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "d6cb9927": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "fist on chin, skeptical look",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "1f953b98": {
+  "emotion": "Crying",
+  "gender": "woman",
+  "does": "whiny cry face, leans in",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "921ea6a5": {
+  "emotion": "Shock",
+  "gender": "man",
+  "does": "jaw dropped, staring",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "5713b3a4": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes up",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "2259c8d8": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "sleeve over mouth, eyes wide",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "d80d3dd0": {
+  "emotion": "Shock",
+  "gender": "man",
+  "does": "hand over mouth, staring",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "8c232992": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "hand over mouth, wincing",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "e4fde405": {
+  "emotion": "Crying",
+  "gender": "woman",
+  "does": "covers mouth, teary eyes",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "2f1428ba": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps, then covers mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "1bcbf2a2": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "finger over lips, cringes",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "ac092eac": {
+  "emotion": "Shock",
+  "gender": "man",
+  "does": "jaw dropped, stares at camera",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "314742dd": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand on head, covers mouth, waves hand",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "6d08e2d1": {
+  "emotion": "Surprise",
+  "gender": "man",
+  "does": "hand over mouth, eyes wide",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "6c15975b": {
+  "emotion": "Crying",
+  "gender": "woman",
+  "does": "covers mouth, scrunched teary face",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "697ffc76": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, jaw drops",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "efc16c6f": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "hand on chin, eyes look up",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "30827b1b": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw drops, covers mouth, eyes huge",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "ff82e653": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "cheek on hand, looks up, frowns",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "a425db93": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "holds phone, pouts, side eye",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "87f1b72c": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "covers mouth, laughs, eyes squint",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "12fb98a8": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, eyes dart",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "f08ae953": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "hand on forehead, covers mouth, smiles",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "1c67089a": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "side eye, leans in, covers mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "52e883ac": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "frowns, pouts, nods impressed",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "696244b4": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw dropped, covers face, hands up",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "7e5917d9": {
+  "emotion": "Bored",
+  "gender": "man",
+  "does": "stares blankly at camera",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "ecec822c": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw drops, covers mouth, leans in",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "b7b37ea4": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, leans in",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "7deea29b": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps, hand over mouth, eyes wide",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "a5bc1b61": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "hand over mouth, giggles",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "7a15b3d4": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "covers face, laughs, hand over mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "70f29f6b": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hands on head, jaw dropped",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "2181f18c": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "finger on temple, eyes wide, frowns",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "cf32aef8": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "stares wide eyed, lips pouted",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "9b8ac73f": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw dropped, then frowns close up",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "0491ff71": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand on forehead, mouth open",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "c40caf5b": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "fingers at open mouth, eyes wide",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "de5d709d": {
+  "emotion": "Surprise",
+  "gender": "man",
+  "does": "gasps, fist over mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "f1260c50": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "hand over mouth, then laughs",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "e49aea32": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps, hand over mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "8793a3de": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "looks up, pressed-lip smile",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "c98b9205": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "side eye, then hand over mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "9a0eb711": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps, then hand over mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "4b9e3d02": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "side eye, gasps, covers mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "f84e67ec": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "open smile, then covers mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "f8b74c59": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "squints at phone, then gasps",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "78f21ac1": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "scrunches face, laughs into fist",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "c66857f2": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw open, then eyes wide",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "67f009b5": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hands over mouth, eyes wide",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "09a9d3ba": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "hands off mouth, smiles, wiggles",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "df3f9035": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide, looks aside",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "4ac60303": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "sleeve over mouth, eyes wide",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "5bcb2a20": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw dropped, then hand over mouth",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "56da2778": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw dropped, hand in hair",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "020d089a": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "laughs at phone, smiles away",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "ad56de17": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "hand over mouth, then laughs",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "1f7febba": {
+  "emotion": "Crying",
+  "gender": "woman",
+  "does": "teary face, hand in hair, smiles",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "16b125ec": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "hand on forehead, covers mouth",
+  "from": "wide:comedy-skit",
+  "checked": "eye"
+ },
+ "9eacd444": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "hand over mouth, then awkward smile",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "0315faae": {
+  "emotion": "Embarrassed",
+  "gender": "man",
+  "does": "frowns hard, then shy smile",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "18eb6231": {
+  "emotion": "Excited",
+  "gender": "woman",
+  "does": "smirks, giggles behind hand",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "f118b39e": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "chin on hand, then covers mouth",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "52234e1d": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "sly smirk, finger at lips",
+  "from": "wide:comedy-skit",
+  "checked": "eye"
+ },
+ "88f855c6": {
+  "emotion": "Tired",
+  "gender": "woman",
+  "does": "hand on forehead, eyes roll shut",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "8e8a4d26": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw dropped, then hand over mouth",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "f7e159c8": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "hand over mouth, laughing eyes",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "e71a8277": {
+  "emotion": "Bored",
+  "gender": "woman",
+  "does": "chin on hand, deadpan stare",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "f52fd3e5": {
+  "emotion": "Excited",
+  "gender": "woman",
+  "does": "smiles, then mouth wide open",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "6ad59bfa": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "hand over mouth, looks aside",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "602296e5": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "109618f6": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "cheek on hand, flat stare",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "af6ccd21": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over nose and mouth, eyes wide",
+  "from": "wide:comedy-skit",
+  "checked": "eye"
+ },
+ "0e313547": {
+  "emotion": "Sad",
+  "gender": "man",
+  "does": "chin on hand, sad stare",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "aca87b63": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "finger on lips, then big smile",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "696b016f": {
+  "emotion": "Bored",
+  "gender": "man",
+  "does": "fist on forehead, flat stare",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "9ddd9f8b": {
+  "emotion": "Excited",
+  "gender": "woman",
+  "does": "eyes wide, grin, then open-mouth laugh",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "ed29c315": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "laughs at phone, covers mouth",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "96ac5f63": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "cbc4c409": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "663728ec": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "pouts, hand over mouth, eyes wide",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "cc0cf6cb": {
+  "emotion": "Crying",
+  "gender": "woman",
+  "does": "hand on forehead, jaw open, covers mouth",
+  "from": "wide:comedy-skit",
+  "checked": "eye"
+ },
+ "f16e3b5b": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "side eye smile, hand over mouth",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "40707db0": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "looks aside, then covers mouth",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "d00ff70e": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "puckers lips, side eye, hand on cheek",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "844dbf74": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, eyes wide, then smiles",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "9c1766ec": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw drops, then hand over mouth",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "e50095e4": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw dropped, eyes wide, looks aside",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "1bb97b49": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "pouts, eyes wide, hair in towel",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "4d3bd41c": {
+  "emotion": "Confused",
+  "gender": "man",
+  "does": "squints at camera, then moves off",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "c4c065f4": {
+  "emotion": "Confused",
+  "gender": "man",
+  "does": "squints, leans into camera",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "c25a0299": {
+  "emotion": "Confused",
+  "gender": "man",
+  "does": "squints at camera, then smirks",
+  "from": "wide:tips-list",
+  "checked": "eye"
+ },
+ "1f9c83a1": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, hand on cheek, leans in",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "9cfc4281": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "frowns, lips parted, red light",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "feae371d": {
+  "emotion": "Excited",
+  "gender": "woman",
+  "does": "hands on cheeks, covers mouth, eyes wide",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "7ec8a20a": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "fixes hair, side eye, eyes wide",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "a41522a6": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "lies down, fingers on mouth, worried",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "4712527b": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "puckers lips, eyes dart, eyes wide",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "b8a75dfc": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "finger on lips, covers mouth, smiles",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "09b2464b": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, frowns, gestures",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "2bdfba31": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "hand on cheek, scrunches lips, smiles",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "45ad316a": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps, hand over mouth",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "b4616655": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "hand on forehead, smirks, covers mouth",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "36695cdc": {
+  "emotion": "Excited",
+  "gender": "woman",
+  "does": "smiles, covers mouth, leans in",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "3d69cab6": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "holds phone, brows raised, eyes wide",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "3dc549f7": {
+  "emotion": "Tired",
+  "gender": "woman",
+  "does": "hand on forehead, sighs, head tilted",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "9891afec": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "hand on forehead, frowns, drops arm",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "9657eab2": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "finger on lip, brows furrowed",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "332917c7": {
+  "emotion": "Disgust",
+  "gender": "woman",
+  "does": "frowns hard, brows furrowed",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "c1413fc5": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "pouts, fist on cheek",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "d801b321": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps, covers mouth, eyes wide",
+  "from": "wide:tips-list",
+  "checked": "eye"
+ },
+ "a3ee3d9d": {
+  "emotion": "Excited",
+  "gender": "woman",
+  "does": "covers mouth, looks up",
+  "from": "wide:testimonial",
+  "checked": "eye"
+ },
+ "32ce0870": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "laughs, hand over mouth, leans in",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "5c9845e8": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "pouts, frowns at camera",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "fc2438cf": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "hand in hair, soft smile",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "7f72b99e": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "mouth open, eyes look aside",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "64e0f1ac": {
+  "emotion": "Excited",
+  "gender": "woman",
+  "does": "leans in, gasps, covers mouth",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "b5a4d17f": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "sips drink, side eye frown",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "b0308226": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "looks aside, tilts head, deadpan",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "9f7a0ccb": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "6696dc34": {
+  "emotion": "Excited",
+  "gender": "woman",
+  "does": "covers mouth, then laughs wide",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "ff79d37a": {
+  "emotion": "Shock",
+  "gender": "man",
+  "does": "hand over mouth, eyes wide",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "97a4fc45": {
+  "emotion": "Confused",
+  "gender": "man",
+  "does": "looks up, squints, scrunches face",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "67a6fe4a": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "smiles, covers mouth laughing",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "137c46be": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps, covers mouth, eyes wide",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "2b1a1b5a": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, eyes wide, then grimace",
+  "from": "wide:tips-list",
+  "checked": "eye"
+ },
+ "7c404dbd": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "eyes wide, lips pursed, side eye",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "a3399d40": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "3fa1e0f2": {
+  "emotion": "Sad",
+  "gender": "man",
+  "does": "flat sad stare at camera",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "2518b18a": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "looks at phone, gasps, covers mouth",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "27bd9f2e": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "frowns, brows up, turns head",
+  "from": "wide:testimonial",
+  "checked": "eye"
+ },
+ "fffdd1a7": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes dart",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "3d8f1d33": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, eyes wide, then gasps",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "243d73fd": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw open, eyes wide, holds phone",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "1c433e2d": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "tired sad stare, tilts head",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "ae79c18d": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw open, brows up, holds phone",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "bce55bb6": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps, then covers mouth laughing",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "4c4673c5": {
+  "emotion": "Annoyed",
+  "gender": "man",
+  "does": "lowers sunglasses, looks over them",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "aabc3af0": {
+  "emotion": "Shock",
+  "gender": "man",
+  "does": "covers mouth, hood up",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "08c0433e": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "worried brows, hand on chest",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "dfddb20f": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps, covers mouth, eyes wide",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "da02cb9f": {
+  "emotion": "Surprise",
+  "gender": "man",
+  "does": "lowers sunglasses, eyes wide",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "cbcfa8f8": {
+  "emotion": "Crying",
+  "gender": "woman",
+  "does": "cries, covers mouth, then sobs",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "50153910": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "hand on head, looks up, winces",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "117dcd4e": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, brows raised",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "4aab3982": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "sips drink, eyes wide, gasps",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "960743e7": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "smiles, then covers mouth",
+  "from": "wide:tips-list",
+  "checked": "eye"
+ },
+ "df3a0b20": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps, covers mouth, eyes wide",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "dfc8bd75": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "eyes wide, blinks, lip curls",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "f8a1c28a": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand on head, mouth open, then pouts",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "6dad7869": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand on head, mouth open",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "bcfb3d9f": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand on temple, eyes wide",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "5f5e8eb5": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "side eyes, raises brows",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "f654697c": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "looks down, then eyes wide",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "ab75d80f": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, looks aside",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "5fbc528b": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "finger on temple, frowning",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "24a58bc3": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps, then covers mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "114c6c4b": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw dropped, then covers mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "fea13ab1": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "frowns, glances sideways",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "c0a22931": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "frowns, then covers mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "8cfffe75": {
+  "emotion": "Scared",
+  "gender": "woman",
+  "does": "arms crossed, worried eyes dart",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "80e84a1f": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "deep frown, finger at chin",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "5d1e9102": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand to head, covers mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "97a8a220": {
+  "emotion": "Disgust",
+  "gender": "woman",
+  "does": "cringe grimace, then frowns",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "49cabd85": {
+  "emotion": "Disgust",
+  "gender": "woman",
+  "does": "frowns, scrunches one eye",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "9b4932d7": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "hand on cheek, looks up",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "e83a16db": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "frowns, then pouts lips",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "fbec0fc9": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw dropped, brows furrowed",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "086f598d": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "hand in hair, purses lips",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "9e78d541": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "stares, mouth slightly open",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "3ff0973f": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "frowns, then covers mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "29905788": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "looks aside, covers mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "5110fcbf": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "frowns, glances sideways",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "aac69723": {
+  "emotion": "Disgust",
+  "gender": "woman",
+  "does": "frowning pout, side eye",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "18e2af15": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "eye roll, pout, wags finger",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "34662a9d": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "eyes wide, then worried side eye",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "8d3f9a7c": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "hand on forehead, squints",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "97416989": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "worried frown, eyes to side",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "8d635d81": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "hand on head, frowns",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "f68e578b": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "mouth open, rolls head back",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "353337f5": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "mouth open, hand at mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "6b0a97f1": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "stares, glances sideways",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "1b2c45c9": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand on cheek, jaw drops",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "33d26af7": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "hand on cheek, squints",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "223f0ba6": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "eyes wide, side eye",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "4e6c4b80": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand on cheek, eyes wide",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "8e8ec40f": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "deep frown, scrunches face",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "ac8bff96": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand on temple, gasps, covers mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "c103497f": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "pouts, raises brows, closes eyes",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "008b75ca": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "fist at chin, frowns, eyes dart",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "aa17faf6": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide, gasps",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "870cc215": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "hood up, frowns at camera",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "1c64ed85": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "mouth in O, then covers mouth",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "ec48d327": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "finger on lip, side eye, smirk",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "3adb1d89": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "lifts glasses, jaw dropped, frowns",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "b0eec244": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes dart sideways",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "ce1996f5": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "sips can through straw, squints",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "b7ade5e5": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw dropped behind hand, eyes wide",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "e112ebf9": {
+  "emotion": "Excited",
+  "gender": "woman",
+  "does": "smiles, hand to mouth, big grin",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "98131fa8": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "pressed lips, side look, covers mouth",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "80b817df": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth on plane",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "fe7cb43a": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "laughs behind hand, then big laugh",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "1783fbf2": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "hand on head, smiles, covers mouth",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "c29ebbcd": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes look up",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "13584c7e": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "stares, then covers mouth",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "7362d26f": {
+  "emotion": "Sad",
+  "gender": "man",
+  "does": "presses lips, frowns at camera",
+  "from": "wide:storytime",
+  "checked": "eye"
+ },
+ "09c7c596": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "fist at mouth, side eye, smirk",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "3ddc97e8": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "giggles behind hand, big smile",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "7d2b8943": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "stares, covers mouth, eyes close",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "ee920b31": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "chin on hand, looks up, covers face",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "0c7afe9e": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "wide-eyed stare, holds plush",
+  "from": "wide:storytime",
+  "checked": "eye"
+ },
+ "717b581d": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "stares, covers mouth, frowns hard",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "272065e4": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, eyes wide",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "bec4c9ca": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "looks down, grimaces, hand on head",
+  "from": "wide:comedy-skit",
+  "checked": "eye"
+ },
+ "83c9c6c3": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "smirks, finger heart, covers mouth",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "4052cd46": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand at mouth, eyes wide",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "93680da4": {
+  "emotion": "Sad",
+  "gender": "man",
+  "does": "presses lips, closes eyes, touched",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "1dcdd855": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps, then covers mouth",
+  "from": "wide:vlog",
+  "checked": "eye"
+ },
+ "77dd87f2": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, looks sideways",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "a4399d15": {
+  "emotion": "Sad",
+  "gender": "man",
+  "does": "pressed lips, slow blink",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "93238df0": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, looks down",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "e3a5aa3a": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "stares, covers mouth, side eye",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "37d22421": {
+  "emotion": "Excited",
+  "gender": "woman",
+  "does": "smiles, finger on cheek, covers mouth",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "30499c1b": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "laughs hard behind hand",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "6e9cdd30": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, eyes look up",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "fb6be322": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, eyes very wide",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "3da23b5a": {
+  "emotion": "Happy",
+  "gender": "man",
+  "does": "smiles, then raises brows, lips pressed",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "6f70f6c7": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, eyes wide",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "efc464ba": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "stares, then covers mouth",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "136e31c7": {
+  "emotion": "Shock",
+  "gender": "man",
+  "does": "covers mouth, eyes wide",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "1b8ac79c": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "stares, covers mouth, frowns hard",
+  "from": "wide:testimonial",
+  "checked": "eye"
+ },
+ "13e92131": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw dropped, eyes wide, held",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "e0e00592": {
+  "emotion": "Excited",
+  "gender": "woman",
+  "does": "hand on head, smirks, covers mouth",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "7d7d4be9": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, eyes wide",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "e464caed": {
+  "emotion": "Excited",
+  "gender": "woman",
+  "does": "covers mouth, eyes wide, grins",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "f4f86b15": {
+  "emotion": "Embarrassed",
+  "gender": "man",
+  "does": "smiles, side eye, hand over eyes",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "95cc148f": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, stares",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "b1dde2e8": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "lowers carton, pouts, side eye",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "7b925558": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "chin on hand, smiles, covers mouth",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "a41703b5": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand on forehead, covers mouth, eyes wide",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "7b0b3742": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "pouts, eyes wide, hand to mouth",
+  "from": "wide:storytime",
+  "checked": "eye"
+ },
+ "427e1d13": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand on head, mouth O, covers mouth",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "1a88269d": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "hand to mouth, then presses lips",
+  "from": "wide:comedy-skit",
+  "checked": "eye"
+ },
+ "1d604cbf": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw drops, then covers mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "8d9d0b7c": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "pouts, hand on head, covers mouth",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "862f865e": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand on head, mouth O, covers mouth",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "a48fcd7f": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, eyes dart",
+  "from": "wide:comedy-skit",
+  "checked": "eye"
+ },
+ "07a54126": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "wide-eyed smile, then covers mouth",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "f2bfc758": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "covers mouth, reaches hand out",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "705ea867": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "eyes wide, finger on lips",
+  "from": "wide:storytime",
+  "checked": "eye"
+ },
+ "0525ff1c": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "stares, side eye, tucks hair",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "c428a150": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "side glare, then covers mouth",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "754c1557": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "smirks, eyes dart, in car",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "c132ca5e": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "side eye, closes eyes, smirks",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "ca5f7b8c": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "frowns, stares wide-eyed, holds plush",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "cd45e9bf": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "frowns eyes shut, hand on forehead",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "c8ca2169": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "hand on forehead, then on face",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "4498f616": {
+  "emotion": "Bored",
+  "gender": "woman",
+  "does": "cheek on hand, rolls eyes",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "3bf8f40f": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "holds phone, frowns, mouth open",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "331d6d62": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "eyes dart, mouth opens, stares",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "0a7f6b96": {
+  "emotion": "Excited",
+  "gender": "woman",
+  "does": "smiles, gasps, covers mouth",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "846d6ed1": {
+  "emotion": "Excited",
+  "gender": "woman",
+  "does": "side eye, smiles, covers mouth",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "8eee0337": {
+  "emotion": "Sad",
+  "gender": "man",
+  "does": "head on fist, sad stare",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "b2fe60bc": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, eyes wide, close up",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "bb86a922": {
+  "emotion": "Disgust",
+  "gender": "woman",
+  "does": "holds phone, grimaces, eyes wide",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "1f8f44ca": {
+  "emotion": "Sad",
+  "gender": "man",
+  "does": "looks aside, squints, closes eyes",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "968b436b": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "tucks hair, eyes wide, hand to mouth",
+  "from": "wide:storytime",
+  "checked": "eye"
+ },
+ "96cc150e": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "hand on forehead, then covers mouth",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "41f6cce8": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw dropped, hand on head, covers face",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "44ca3526": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "frowns, hand on chin, eyes wide",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "670b40f9": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "stares, then covers mouth",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "87796fa9": {
+  "emotion": "Confused",
+  "gender": "man",
+  "does": "scowls, eyes dart sideways",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "2d690d1b": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand on forehead, eyes dart wide",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "deb14fe5": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "hand on forehead, smirks, covers face",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "929d2420": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "sips drink, eyes wide, presses lips",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "c18e46cf": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "reads phone, looks up wide-eyed",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "2ff9dab2": {
+  "emotion": "Shock",
+  "gender": "man",
+  "does": "jaw dropped, frowns, eyes wide",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "2dd29194": {
+  "emotion": "Sad",
+  "gender": "man",
+  "does": "grabs hair, then fist on mouth",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "48dc926a": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, eyes go wide",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "c8450515": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "fist on mouth, eyes wide",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "3ae8c197": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "laughs behind hand, then grins",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "0d6652e9": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "side eye, then hand over mouth",
+  "from": "wide:comedy-skit",
+  "checked": "eye"
+ },
+ "d1e9fae5": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "stares, covers mouth, frowns hard",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "de141a50": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "covers mouth, then laughs openly",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "4433d21f": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes dart sideways",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "1b4b8671": {
+  "emotion": "Embarrassed",
+  "gender": "man",
+  "does": "smirks, then covers face with hand",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "e1167955": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "chin on hand, smiles, looks away",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "f86442dd": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps, covers mouth, then smiles",
+  "from": "wide:vlog",
+  "checked": "eye"
+ },
+ "8c703888": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "looks aside surprised, covers mouth laughing",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "f6f3a21d": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps, then covers mouth",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "0fe0a469": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "04f3bc1b": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide, looks aside",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "34b2274f": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "closes eyes, covers mouth, eyes wide",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "869179e1": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "bites snack, puckers lips, eyes widen",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "51d06fc0": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "hand over mouth, giggles, smiles",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "2433d52f": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "closes eyes, then covers mouth",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "57d5a0d3": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "laughs with big smile, waves hand",
+  "from": "wide:vlog",
+  "checked": "eye"
+ },
+ "08c0d1cc": {
+  "emotion": "Shock",
+  "gender": "man",
+  "does": "hand over mouth, eyes wide",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "6094716e": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw dropped, eyes wide, hand in hair",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "11f06a70": {
+  "emotion": "Shock",
+  "gender": "man",
+  "does": "mouth wide open, brows raised",
+  "from": "wide:comedy-skit",
+  "checked": "eye"
+ },
+ "5e3ee965": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps, then covers mouth",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "5b345958": {
+  "emotion": "Disgust",
+  "gender": "woman",
+  "does": "holds phone up, grimaces",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "b2308d42": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "5a6f0d6d": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "eats a bite, pouts, eyes wide",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "3efe03c0": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "squints, frowns, blinks slowly",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "4c26c779": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, eyes wide, then purses lips",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "2ebe7739": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "stares, then covers mouth",
+  "from": "wide:comedy-skit",
+  "checked": "eye"
+ },
+ "e53adc8e": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "sad look, head tilted",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "2d93cd0b": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "mouth ajar, then covers mouth",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "3e6ba74c": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "side eye, frowns, pouts",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "0fe5a053": {
+  "emotion": "Confused",
+  "gender": "man",
+  "does": "frowns, squints, grimaces",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "53ab862e": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "stares, then covers mouth",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "577e5607": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "finger on lip, smirks",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "6c419966": {
+  "emotion": "Shock",
+  "gender": "man",
+  "does": "mouth open, stares, looks aside",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "58bbdc07": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, eyes wide",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "e9bb0117": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "84316063": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "stares, looks aside, covers mouth",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "25d062a9": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "pouts, covers mouth, eyes wide",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "a0fd2afc": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "blank stare, covers mouth, eyes wide",
+  "from": "wide:testimonial",
+  "checked": "eye"
+ },
+ "d15c14b6": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "mouth ajar, frowns, covers mouth",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "f457375b": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "stares, covers mouth, eyes wide",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "12d9c3c3": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw dropped, hand on forehead",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "ab8ba4df": {
+  "emotion": "Confused",
+  "gender": "man",
+  "does": "lowers sunglasses, frowns over them",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "55218672": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "2c76dbb5": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "finger on temple, eyes widen, covers mouth",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "6b12db25": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "stares, covers mouth, eyes wide",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "6173c050": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "mouth open, brows furrowed, looks aside",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "5108fb7e": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "hand over mouth, eyes smiling",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "75c143ff": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "stares, covers mouth, eyes wide",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "f0d7d12a": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "covers face laughing, then grins wide",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "5c625138": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "hand on cheek, grimaces, covers mouth",
+  "from": "wide:comedy-skit",
+  "checked": "eye"
+ },
+ "95a2d296": {
+  "emotion": "Confused",
+  "gender": "man",
+  "does": "hand on head, frowns, stares",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "fc605439": {
+  "emotion": "Confused",
+  "gender": "man",
+  "does": "squints, frowns, leans in",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "5fc44202": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "eye patches on, hand raised, pouts",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "9476932b": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps, covers mouth",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "7331242a": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, then mouth hangs open",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "e6c388f9": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "covers mouth, looks aside, smiles",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "7bbf2d50": {
+  "emotion": "Excited",
+  "gender": "woman",
+  "does": "gasps, covers mouth, cries out",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "a6d08ac1": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw dropped, eyes wide, holds phone",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "2996f432": {
+  "emotion": "Confused",
+  "gender": "man",
+  "does": "takes a bite, frowns, leans back",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "e6b0208c": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps, covers mouth, eyes wide",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "c7d601bc": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand on forehead, mouth open, then pouts",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "f435930f": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "eyes wide, gasps, covers mouth",
+  "from": "wide:vlog",
+  "checked": "eye"
+ },
+ "d67c1d5b": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "4e4ff5f9": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "eyes wide, brows knit, teeth showing",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "f2e8c487": {
+  "emotion": "Laugh",
+  "gender": "man",
+  "does": "covers mouth, then laughs",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "c8f5292b": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps, covers mouth, turns away",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "d9076506": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, eyes wide, then blank",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "47188302": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "looks aside, rolls eyes",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "9f1529f1": {
+  "emotion": "Shock",
+  "gender": "man",
+  "does": "hand over mouth, eyes wide",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "80d57d48": {
+  "emotion": "Annoyed",
+  "gender": "man",
+  "does": "rubs chin, smirks, thumb back",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "77f770d3": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "covers mouth laughing, then grins",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "50aaa654": {
+  "emotion": "Confused",
+  "gender": "man",
+  "does": "lowers sunglasses, frowns",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "8872e7b2": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "fist up, frowns, leans in pouting",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "5d0687be": {
+  "emotion": "Disgust",
+  "gender": "man",
+  "does": "looks at phone, grimaces",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "ac769b18": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "stares, covers mouth, eyes wide",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "2ef7ce35": {
+  "emotion": "Shock",
+  "gender": "man",
+  "does": "smirks, then covers mouth",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "c85e2358": {
+  "emotion": "Disgust",
+  "gender": "woman",
+  "does": "holds phone, grimaces, frowns",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "e70aceb1": {
+  "emotion": "Shock",
+  "gender": "man",
+  "does": "stares stunned, brows knit",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "5fb6b6c2": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "pouts, frowns, touches lips",
+  "from": "wide:comedy-skit",
+  "checked": "eye"
+ },
+ "438c041a": {
+  "emotion": "Embarrassed",
+  "gender": "man",
+  "does": "hand on temple, smiles, covers mouth",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "cf1729ec": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw dropped, sunglasses on head",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "2016b0f9": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "stares, covers mouth, eyes wide",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "9d465aca": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "hand on temple, stares blankly",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "b3399582": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, eyes wide, purses lips",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "c8590951": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "stares, covers mouth, eyes wide",
+  "from": "wide:comedy-skit",
+  "checked": "eye"
+ },
+ "4ee925ea": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "stares, covers mouth, looks aside",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "2202db5d": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "leans in smirking, fingers on lips",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "a6c2694d": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "1d3a211e": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "stares, covers mouth, then frowns",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "1780afb7": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps, hand on head, cringes smiling",
+  "from": "wide:testimonial",
+  "checked": "eye"
+ },
+ "8c117bd3": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "pouts lips, tilts head, squints",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "8b615577": {
+  "emotion": "Happy",
+  "gender": "man",
+  "does": "hand on cheek, soft smile",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "6f6f8abf": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "hand over mouth, eyes dart sideways",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "18601fcf": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "stares, then covers mouth, looks aside",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "5c8f6763": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "gestures, then finger on lip thinking",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "4fcc5778": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "frowns, squints one eye, puzzled",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "5eff5cc1": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, then awkward smile",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "b103c966": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps, then covers mouth, eyes wide",
+  "from": "wide:testimonial",
+  "checked": "eye"
+ },
+ "21e39929": {
+  "emotion": "Shock",
+  "gender": "man",
+  "does": "hand over mouth, eyes wide",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "6da6bbec": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw dropped, brows furrowed, holds phone",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "47129144": {
+  "emotion": "Surprise",
+  "gender": "man",
+  "does": "hand over mouth, steady stare",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "71d9e320": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "hand on forehead, laughs wide",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "4121bebe": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "stares, puts hand on forehead",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "650600b5": {
+  "emotion": "Happy",
+  "gender": "man",
+  "does": "smirks and stares at camera",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "7f6729b9": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "side eye, gasps, covers mouth",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "f432cb45": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand on mouth, gasps",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "73d953d7": {
+  "emotion": "Surprise",
+  "gender": "man",
+  "does": "covers mouth, then smiles, hand on head",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "62fcf1d5": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "hand on mouth, side eye, giggles",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "66107b42": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "side eye in car, then smirks",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "1a032e35": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps, covers mouth, puffs cheeks",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "bbd2b4b3": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw drops, hand up, then cringes",
+  "from": "wide:testimonial",
+  "checked": "eye"
+ },
+ "df9caacb": {
+  "emotion": "Bored",
+  "gender": "man",
+  "does": "blank stare, then hand over mouth",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "e237bc6a": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw dropped, eyes wide, holds phone",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "39cc4e9d": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "looks down, frowns, eyes closed",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "5d0d8efb": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "stares, then covers mouth",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "505fc582": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "covers mouth, looks up, giggles",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "916ce865": {
+  "emotion": "Confused",
+  "gender": "man",
+  "does": "frowns at camera, then covers mouth",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "a849027e": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, eyes wide, gasps",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "d1a785a4": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "pouts, looks aside, frowns",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "d7808e05": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "eyes wide, frowns, leans in",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "dd5f5d8f": {
+  "emotion": "Shock",
+  "gender": "man",
+  "does": "covers mouth, eyes dart sideways",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "723f3947": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "smiles, then covers mouth",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "1bdc690e": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, looks side to side",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "0b7dabe2": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "pouts, chin on hand, eyes close",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "d5f2957b": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw dropped, eyes wide, hand on head",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "baef57f7": {
+  "emotion": "Shock",
+  "gender": "man",
+  "does": "hand on cheek, then covers mouth",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "778394dd": {
+  "emotion": "Crying",
+  "gender": "woman",
+  "does": "brings hand to mouth, eyes tear up",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "be88d9ca": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "rolls eyes, scrunches face laughing",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "9bc81af6": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "presses lips, frowns, closes eyes",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "4b496959": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand on cheek, eyes wide, frowns",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "277e6198": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps looking aside, then covers mouth",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "252ef7df": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "looks at phone, then side eye",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "baeed1db": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "scrunches face, hand on forehead, smiles",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "32fa3565": {
+  "emotion": "Excited",
+  "gender": "woman",
+  "does": "gasps with hand up, then covers mouth",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "54d486b0": {
+  "emotion": "Surprise",
+  "gender": "man",
+  "does": "hand on cheek, stares, raises fist",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "d6dc75f7": {
+  "emotion": "Happy",
+  "gender": "man",
+  "does": "hand on chin, then covers mouth",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "a5adf8d5": {
+  "emotion": "Surprise",
+  "gender": "man",
+  "does": "smiles, then covers mouth, side eye",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "040f1ba6": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, eyes wide",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "bbc3212b": {
+  "emotion": "Excited",
+  "gender": "woman",
+  "does": "covers mouth, gasps, laughs",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "9c5afdbd": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "holds fist over mouth, stares",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "56f1c9f6": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "eyes wide, frowns, leans in",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "48e9c9cc": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand on temple, gasps, covers mouth",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "428e4c7a": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "bites finger, eyes wide",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "dbe546aa": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps, covers mouth, eyes dart",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "0a1a1cfd": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "side eye, then stares ahead",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "aec21858": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "fist over mouth, eyes dart, laughs",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "97bfbde3": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "hand on chin, looks up, covers mouth",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "9871de57": {
+  "emotion": "Excited",
+  "gender": "woman",
+  "does": "looks up beaming, then covers mouth",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "e61d9228": {
+  "emotion": "Shock",
+  "gender": "man",
+  "does": "covers mouth, eyes wide",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "a4349eab": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "stares, then covers mouth, side eye",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "85e5269c": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw dropped, eyes wide, hand on head",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "1c713648": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "covers mouth, eyes squeeze shut laughing",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "7d09eb22": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "frowns thinking, then covers mouth, eyes wide",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "8c2517df": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "pressed-lip smile, finger up, fist to chin",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "cbbda974": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "hides mouth in sleeve, giggling eyes",
+  "from": "wide:comedy-skit",
+  "checked": "eye"
+ },
+ "49c6d979": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "head on hand, small smile, side eye",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "42c559d4": {
+  "emotion": "Surprise",
+  "gender": "man",
+  "does": "smiles, then covers mouth with hand",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "8b10bb96": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "covers mouth, eyes shut, then laughs",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "d51921ff": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps, fixes hair, covers mouth",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "55db9073": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand on head, side eye, covers mouth",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "ebcc8542": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, leans in to camera",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "a49d59d3": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps wide-eyed, cringes, hand on forehead",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "aedbc20e": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "covers mouth eyes wide, then grins",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "d786e87b": {
+  "emotion": "Bored",
+  "gender": "woman",
+  "does": "blank stare down, head tilted",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "9d3251d8": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "hand on head, then covers mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "04aeab60": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "stares wide-eyed, covers mouth",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "5653330a": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand on forehead, eyes go wide",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "ae359507": {
+  "emotion": "Surprise",
+  "gender": "man",
+  "does": "hand on forehead, stunned stare",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "862639bf": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "stares, covers mouth, eyes wide",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "21b602b1": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "hands on cheeks, then covers laughing mouth",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "bd3594ba": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, worried brows",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "3bcc4358": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "eyes wide, teeth gritted, fist to mouth",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "113c1a21": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "covers mouth, scrunches face, laughs",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "03e6112b": {
+  "emotion": "Confused",
+  "gender": "man",
+  "does": "frowns, squints at camera",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "581eefef": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers open mouth, eyes bulging",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "5871d801": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand at mouth, wide eyes, side eye",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "aacec233": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "deep frown, brows knit, lips down",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "cfcfe555": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "hand on forehead, closes eyes, rolls eyes",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "5a5b3054": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps, covers mouth, eyes wide",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "617f95ab": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps, hand on head, cringes",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "023a07c7": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "pouts, then covers mouth wide-eyed",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "ae7d3c31": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps, touches hair, covers mouth",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "b858a06e": {
+  "emotion": "Confused",
+  "gender": "man",
+  "does": "frowns hard at camera",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "3a3c7c83": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "hand on head, smiles, rolls eyes",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "29c97861": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "fist to mouth, eyes wide",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "3f85f38e": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, staring",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "56b3b21d": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "side eye, smirks, looks back",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "0deae665": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "hand on cheek, side eye, giggles",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "3ed479d9": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "head on hand, closes eyes, smiles",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "8112db1d": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "pouts, lips pressed, looks aside",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "924461d4": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "smirks, closes eyes, sleeve to chin",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "949e4dc4": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "covers mouth, glances up and aside",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "a3c0064e": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "hand by ear, stares wide-eyed",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "16c4b2a9": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "head on hand, sad stare",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "fcd9774c": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps, covers mouth, worried eyes",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "74982596": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "covers mouth, eyes wide, laughs",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "d010741f": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "hand on cheek, looks away, smiles",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "a30d6b3d": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "hand over forehead, cringes, groans",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "e19e3810": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, eyes wide",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "3d4adf2d": {
+  "emotion": "Sad",
+  "gender": "man",
+  "does": "lips pressed, looks aside, hand over face",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "f8438a73": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "covers mouth, face scrunched laughing",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "46875b5a": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "side eye, smiles, laughs",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "22c9279d": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "eyes closed, sad stare, hand on forehead",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "a06e2359": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "fist to mouth, eyes wide",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "5ee76485": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, eyes wide",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "38176ffd": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "hand on chin, then big smile",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "e41689a8": {
+  "emotion": "Happy",
+  "gender": "man",
+  "does": "smirks, hand gesture, hand at chin",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "f1708e4a": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "side eye, scrunches face grinning",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "20930459": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "smirks, touches hair, smiles",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "38ff0bd9": {
+  "emotion": "Surprise",
+  "gender": "man",
+  "does": "finger at temple, then covers mouth",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "36408dca": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "head on hand, sad stare",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "015637bd": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "hand on cheek, looks up, smiles",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "70de193e": {
+  "emotion": "Crying",
+  "gender": "woman",
+  "does": "scrunches face, bares teeth crying",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "f265de6e": {
+  "emotion": "Crying",
+  "gender": "woman",
+  "does": "frowns, wails, squeezes eyes shut",
+  "from": "wide:comedy-skit",
+  "checked": "eye"
+ },
+ "657fc05b": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand on forehead, worried look away",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "e468f9f1": {
+  "emotion": "Embarrassed",
+  "gender": "man",
+  "does": "smiles, then covers face with hand",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "3d4650cb": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "hands on cheeks, then covers mouth laughing",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "56ae3dcb": {
+  "emotion": "Shock",
+  "gender": "man",
+  "does": "jaw dropped, stares at camera",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "24a7fe30": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "closes eyes, smirks, looks aside",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "74cb0230": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "finger to lip, puckers, raises brows",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "1c511f3b": {
+  "emotion": "Tired",
+  "gender": "woman",
+  "does": "hand on head, tired pressed lips",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "098a3b47": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw open, then covers mouth",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "8c221554": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "holds back smile, hand over face",
+  "from": "wide:comedy-skit",
+  "checked": "eye"
+ },
+ "1e2692b4": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "4e11b858": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "hand on cheek, looks up smiling",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "ee3cc1cb": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "smirks, rests chin on hand",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "e4c60030": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "side eye, winks, looks back",
+  "from": "wide:testimonial",
+  "checked": "eye"
+ },
+ "f6be1481": {
+  "emotion": "Shock",
+  "gender": "man",
+  "does": "hand over mouth, eyes wide",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "d03b34fd": {
+  "emotion": "Happy",
+  "gender": "man",
+  "does": "smiles, then hand over mouth",
+  "from": "wide:tips-list",
+  "checked": "eye"
+ },
+ "2e77e290": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "stares, then covers mouth",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "5478bc6d": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "covers mouth, then laughs openly",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "ab414010": {
+  "emotion": "Excited",
+  "gender": "woman",
+  "does": "hand on head, open mouth, covers mouth",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "d326d6e2": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "sips drink, then eyes go wide",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "14af938f": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "looks up, closes eyes smiling",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "01ae80df": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "13640d94": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "frowns down at camera",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "86498bd5": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps, covers mouth, eyes wide",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "861e4248": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw drops, covers mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "0ac49932": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "side eye, hand on cheek",
+  "from": "wide:testimonial",
+  "checked": "eye"
+ },
+ "a9e8b71f": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "adjusts sunglasses, purses lips",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "4ef00c31": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "looks down, then smirks",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "f5c16144": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "pursed lips, then hand over mouth",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "4dc0dd59": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "stares, covers mouth, eyes wide",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "3f83896c": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "8bd31524": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw drops, hand on head, cringes",
+  "from": "wide:testimonial",
+  "checked": "eye"
+ },
+ "c2643dd9": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "hand at mouth, worried stare",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "2c75d013": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "frowns wide-eyed, phone in hand",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "b6354c47": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, stares",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "67d96608": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "gestures, then covers mouth",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "4308f653": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "smiles sideways, then covers mouth",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "07b3dd78": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, then wide-eyed grin",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "e20b75c6": {
+  "emotion": "Surprise",
+  "gender": "man",
+  "does": "mouth open, brows up, stares",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "40765faa": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "holds drink, covers mouth, sad eyes",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "c84bba5b": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "fingers over mouth, shy look",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "9fc91db0": {
+  "emotion": "Shock",
+  "gender": "man",
+  "does": "hand over mouth, wide eyes",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "3bdcfbcb": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps, brings hand to mouth",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "15df0e21": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "looks around, then covers mouth",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "fd9fb1c2": {
+  "emotion": "Excited",
+  "gender": "woman",
+  "does": "hand on chin, mouth open, covers mouth",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "40d5ef93": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "furrowed brows, grimace at camera",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "51808eeb": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "scrunches face, covers mouth laughing",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "8e3e60cd": {
+  "emotion": "Shock",
+  "gender": "man",
+  "does": "hand over mouth, wide eyes",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "d640495f": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "smiles, covers mouth, grins",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "d320eac4": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "smiles, looks away, grins",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "9f489299": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "side eye, mouth open, covers mouth",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "00724c37": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "fist over mouth, smiles, covers again",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "b5408458": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "hand over face, then grimaces",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "f16ea086": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "hand over mouth, eyes smile",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "6dea2f8b": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, gasps, hand on head",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "21b82b45": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "hand on forehead, pained frown",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "e3da58b1": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "stares, then finger on pursed lips",
+  "from": "wide:testimonial",
+  "checked": "eye"
+ },
+ "06bd718e": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw drops, covers mouth",
+  "from": "wide:vlog",
+  "checked": "eye"
+ },
+ "cd66dff0": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "covers mouth, laughs eyes shut",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "0679bc02": {
+  "emotion": "Scared",
+  "gender": "woman",
+  "does": "bites finger, looks sideways",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "7b4e08c3": {
+  "emotion": "Scared",
+  "gender": "man",
+  "does": "hand through hair, worried stare",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "9cd2a277": {
+  "emotion": "Excited",
+  "gender": "woman",
+  "does": "hand on chin, open grin, covers mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "ea8c8dc9": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "smiles softly, tilts head",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "e2782ef5": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, then looks up smiling",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "8c965094": {
+  "emotion": "Scared",
+  "gender": "man",
+  "does": "hand on forehead, frozen stare",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "f55fe86b": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "looks away, then smiles at camera",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "e1d9c3fd": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "hand on forehead, smiles",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "7a9dc768": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps, covers mouth, eyes wide",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "edba4f42": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "pouts, hand in hair",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "c5b18906": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "side eye, then frowns down",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "d013d4d9": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "stares, then brows raise worried",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "f454d0b0": {
+  "emotion": "Disgust",
+  "gender": "woman",
+  "does": "scoffs sideways, covers mouth, scowls",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "0b8a707e": {
+  "emotion": "Excited",
+  "gender": "woman",
+  "does": "open-mouth gasp, then covers mouth",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "1b72266e": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "raises hand, smirks, covers mouth",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "2fdc9c65": {
+  "emotion": "Tired",
+  "gender": "woman",
+  "does": "hand on head, covers mouth, slumps",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "a484f526": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "frowns at camera holding phone",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "09bc0210": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "sad stare, then hand on forehead",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "67704bd6": {
+  "emotion": "Tired",
+  "gender": "woman",
+  "does": "hand on forehead, looks aside",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "eec588ca": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "eyes wide, lips pressed, leans in",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "fe041f06": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "pouts, glances aside, holds phone",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "a56259f9": {
+  "emotion": "Shock",
+  "gender": "man",
+  "does": "hand on head, jaw dropped",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "c94b6fee": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "winces, grimaces, looks aside",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "4a475cca": {
+  "emotion": "Scared",
+  "gender": "woman",
+  "does": "grimaces, teeth clenched, eyes shut",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "b9110623": {
+  "emotion": "Shock",
+  "gender": "man",
+  "does": "hand over mouth, wide eyes",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "c7bb971b": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "open mouth, hand on head, tight smile",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "c8d37831": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "side eye, pressed lips, covers mouth",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "ccfef503": {
+  "emotion": "Bored",
+  "gender": "woman",
+  "does": "sleeve over mouth, rolls eyes",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "a0aa8312": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "covers mouth, looks up, smiles",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "85827b08": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "side eye, hand in hair",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "a76b77df": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "pressed lips, tilts head, side eye",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "f939b100": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand on forehead, jaw dropped",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "4a920afb": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "side eye, then hands over mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "9a8bf6ce": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "pressed lips, then hand over mouth",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "7480454a": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "looks up, then smiles at camera",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "e4f14115": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "fixes braid, then hand over mouth",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "b4063174": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "fixes hair, eyes go wide",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "e349ab14": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "sad stare, slow blink",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "f7311686": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "67bd325a": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "hand on head, awkward smirk",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "25dc5a6a": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "tucks hair, grimaces, covers mouth",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "2740f6f1": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "hand on cheek, dreamy smile",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "13ae0794": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "mouth wide open, then laughs",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "d3806528": {
+  "emotion": "Happy",
+  "gender": "man",
+  "does": "points thumb, smirks, fist to mouth",
+  "from": "wide:tips-list",
+  "checked": "eye"
+ },
+ "250cc76f": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "hand on cheek, pouts, side eye",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "2cb7ed76": {
+  "emotion": "Bored",
+  "gender": "woman",
+  "does": "chin on hand, blank stare",
+  "from": "wide:testimonial",
+  "checked": "eye"
+ },
+ "ae938d79": {
+  "emotion": "Crying",
+  "gender": "woman",
+  "does": "hand over mouth, brows up, teary",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "1e95995e": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "hand on head, wide eyes, looks around",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "10e8aba4": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "pressed lips, smirks, finger to lips",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "7f70d44f": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "side eye, smirk, finger to lips",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "b62676fb": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "touches hair, eyes go wide",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "817d1fee": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "finger on temple, frowns, looks aside",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "3f3bd4a8": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "hand over open mouth, then smiles",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "1b673200": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "finger at chin, squints, tilts head",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "325faad5": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "both hands over mouth, eyes wide",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "4745215a": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "side eye, then smirks at camera",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "727cc1f2": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "hand over mouth, laughs",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "9c5342f3": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "frowns, then laughs behind hand",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "48effe46": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "hand over mouth, eyes up, giggles",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "2fa7cac1": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "d9d7bc7b": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "hand on chin cringing, then laughs",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "5065d05f": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "pouts, frowns, side eye",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "f02739d2": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "hands over face, laughs, grins",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "ce915cf3": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "gasps smiling, hand on chin",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "155f9087": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "mouth open, grimaces, covers mouth",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "890e63a8": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw dropped, then covers mouth",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "c0745ac7": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "close up teary stare",
+  "from": "wide:vlog",
+  "checked": "eye"
+ },
+ "c3106a39": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "looks up, smiles, laughs into fist",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "342ccb13": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "hand over mouth, then smirks",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "aa7b1092": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "hand on cheek, eyes wide",
+  "from": "wide:tips-list",
+  "checked": "eye"
+ },
+ "bb5b7be0": {
+  "emotion": "Crying",
+  "gender": "woman",
+  "does": "wide eyes, hand over mouth, teary",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "4ff9afb8": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "hand over mouth, gasps, looks up",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "ee1a10bd": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw dropped, then grimaces",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "781357a2": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "lowers drink, jaw dropped",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "59cbe02c": {
+  "emotion": "Shock",
+  "gender": "man",
+  "does": "gasps, hand over mouth, eyes wide",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "42d03e94": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "head on hand, sad stare",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "526c1ae8": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "ff39f498": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "laughs, covers mouth, grins",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "d4b742b6": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand at temple, jaw dropped",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "b6f5ed95": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "laughs, then hand over mouth",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "ed714e82": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "bace9889": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps, covers mouth, leans in",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "dadb9dbb": {
+  "emotion": "Crying",
+  "gender": "woman",
+  "does": "hand over mouth, teary eyes",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "4d3b9278": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "looks at phone, then stares wide eyed",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "a3215c3e": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps, then hand over mouth",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "0e386d85": {
+  "emotion": "Excited",
+  "gender": "woman",
+  "does": "open mouth smile, hands over mouth",
+  "from": "wide:testimonial",
+  "checked": "eye"
+ },
+ "115c6fe2": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "holds phone, frowns, nods",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "277fe331": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "hands over mouth, giggles into fist",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "d885f2e5": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "reads phone, looks up wide eyed",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "541346e5": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "open mouth gasp, hand over mouth",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "03484021": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "eyes wide, mouth parted, grimaces",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "9662b501": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "hand over mouth, then smiles",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "92e8fd03": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "stirs cup, then jaw drops",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "980eeeea": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "smiles, covers mouth, laughs",
+  "from": "wide:testimonial",
+  "checked": "eye"
+ },
+ "69309847": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "tight smile, finger on lips",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "a2848de5": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "tight lips, wide eyes, grimaces",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "0791a3b3": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "finger on lip, gasps, covers mouth",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "40b2a610": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "purses lips, pouts, frowns",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "5ac57c7d": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "tight lips, side eyes, then smiles",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "85da2964": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "mouth opens, then hand over mouth",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "d97ee6b9": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "hand on cheek, looks up smiling",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "b2c24050": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "jaw drops, then pouty cry face",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "8e3e2477": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand on head, then covers mouth",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "9d86d9f2": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "hand in hair, looks up, squints",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "f3ced523": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "hand over mouth, laughs, then smiles",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "610c2f7b": {
+  "emotion": "Annoyed",
+  "gender": "man",
+  "does": "pulls sunglasses down, stares",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "fcdd7368": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "presses lips, eyes wide, side glance",
+  "from": "wide:storytime",
+  "checked": "eye"
+ },
+ "15217393": {
+  "emotion": "Shock",
+  "gender": "man",
+  "does": "jaw open, stares, held gasp",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "03370536": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "hand over mouth, eyes look around",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "4c5f7c70": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand on head then over mouth",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "ec851cb1": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "hand on forehead, gasps, then smiles",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "716c8cb6": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "frowns at phone, jaw open, leans in",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "48495a5b": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw drops, hand over mouth",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "2758a458": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "sad stare into camera",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "4aeb8d64": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "hand at mouth, eyes widen, side glance",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "cc292ec8": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "chin on hand, smiles shyly",
+  "from": "wide:testimonial",
+  "checked": "eye"
+ },
+ "c695143c": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw open, hand on cheek",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "61c6a6a3": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "86531e88": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "jaw drops, then big smile",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "8018c845": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw drops, hand over mouth, eyes wide",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "0769f547": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "smirks, covers mouth, laughs",
+  "from": "wide:storytime",
+  "checked": "eye"
+ },
+ "2cc7c297": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "chin on hand, smiles, looks up",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "d086a838": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "hand on cheek, smirks, looks away",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "4901e017": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, then hand on head",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "aac6499c": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "smiles, fingers at lips",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "0aca4661": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "looks up, smirks, hand to mouth",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "0e06122d": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "smiles, covers mouth, laughs",
+  "from": "wide:testimonial",
+  "checked": "eye"
+ },
+ "4c7d0edc": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, frowns, eyes wide",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "ae7e330e": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps, hand over mouth, eyes wide",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "babad565": {
+  "emotion": "Shock",
+  "gender": "man",
+  "does": "jaw open, hand on head, stares",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "8780e520": {
+  "emotion": "Bored",
+  "gender": "woman",
+  "does": "cheek on hand, looks up, smiles",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "3cca4b97": {
+  "emotion": "Tired",
+  "gender": "woman",
+  "does": "hand on face, squints, facepalm",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "57fb3859": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "finger at lip, then covers mouth",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "7e5bdee2": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "side glance, then laughs, hand out",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "343683de": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "sips drink wide eyed, jaw drops",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "de24763a": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "sad stare, head tilted",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "65b92eed": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "finger at lip, covers mouth, laughs",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "753d5781": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "pouts, hand on forehead",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "6fe5c32f": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "fist over mouth, teary eyes",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "d008f55d": {
+  "emotion": "Shock",
+  "gender": "man",
+  "does": "pulls sunglasses down, eyes wide",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "f24f800a": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "fist over mouth, looks down",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "a4d91f0b": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, frowns, jaw drops",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "de11e5ba": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand on forehead, gasps, covers face",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "11dedaec": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "fixes hair, shy smile",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "ee1551c9": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "sips wide eyed, then grimaces",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "066f7108": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "hand on cheek, sad pout",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "088647c7": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "hand over mouth, looks aside",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "d405b2ca": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "finger at lip, looks up, smiles",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "44b6ab6c": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "finger gun at temple, pouts",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "3de76574": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "smirks, then finger to lips",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "1c664a49": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw open, glances at phone",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "5a3cb5c3": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "covers mouth, cry laughs, grins",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "da6eaa8e": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "hand over face, winces",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "7131d4ae": {
+  "emotion": "Annoyed",
+  "gender": "man",
+  "does": "stares, then bites wrap wide eyed",
+  "from": "wide:comedy-skit",
+  "checked": "eye"
+ },
+ "1268c159": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "lying down, side eye, smirks",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "3777afb7": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "leans in, hand over mouth",
+  "from": "wide:testimonial",
+  "checked": "eye"
+ },
+ "c6e10ac4": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "hand on cheek, looks around, smiles",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "598d9d8c": {
+  "emotion": "Shock",
+  "gender": "man",
+  "does": "gasps, fist over mouth",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "d5cfbf06": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "eyes wide, hand on head then mouth",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "482d1121": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps, covers mouth, leans in",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "9c80b4ef": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes dart",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "94d211f9": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand on forehead, jaw dropped",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "0788a8c7": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "sips wide eyed, then grimaces",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "93fec34d": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "frowns at phone, looks up shocked",
+  "from": "wide:testimonial",
+  "checked": "eye"
+ },
+ "67a22713": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "cheek on hand, smirks, shushes",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "142ea81a": {
+  "emotion": "Excited",
+  "gender": "woman",
+  "does": "finger at lips, covers mouth, grins",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "3b972cf0": {
+  "emotion": "Tired",
+  "gender": "woman",
+  "does": "hand on forehead, sighs, covers mouth",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "5417ba87": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "lying down, side eye, smirks",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "c12902c3": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "666993dd": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand on forehead, jaw open",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "f329290c": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "chin on hand, frowns at camera",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "a6103764": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "frowns, finger at lip, looks aside",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "48e919ef": {
+  "emotion": "Shock",
+  "gender": "man",
+  "does": "covers mouth, leans in",
+  "from": "wide:tips-list",
+  "checked": "eye"
+ },
+ "066111df": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "presses lips, looks around, hand to chin",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "b68b5e53": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw open, turns to camera",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "13d54377": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "smirks, finger to lips, side eye",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "bf169837": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "finger at lip, smirks, shushes",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "839619c7": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "smiles, looks around, grins",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "ee928c98": {
+  "emotion": "Bored",
+  "gender": "woman",
+  "does": "cheek on fist, blank stare",
+  "from": "wide:tips-list",
+  "checked": "eye"
+ },
+ "15fa99f4": {
+  "emotion": "Surprise",
+  "gender": "man",
+  "does": "wide stare, then hand over mouth",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "cfb8bf23": {
+  "emotion": "Happy",
+  "gender": "man",
+  "does": "smirks, glances aside, hand behind head",
+  "from": "wide:tips-list",
+  "checked": "eye"
+ },
+ "150dc7db": {
+  "emotion": "Shock",
+  "gender": "man",
+  "does": "hand over mouth, eyes dart",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "df4407b7": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "squints, fingers on lips, grimaces",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "d4acd354": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "lies back, squints, tilts head",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "ac1142bb": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "hand on chin, eyes go wide",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "4ce357f6": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "finger on lip, then big grin",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "3f921338": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "laughs, covers mouth, then smiles",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "ab834ab8": {
+  "emotion": "Excited",
+  "gender": "woman",
+  "does": "presses lips, wide eyes, side eye",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "5cd5cba6": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "stares, eyes widen, then frowns",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "3530c612": {
+  "emotion": "Tired",
+  "gender": "woman",
+  "does": "hand on head, smirks, rests chin",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "bf7657b0": {
+  "emotion": "Bored",
+  "gender": "woman",
+  "does": "fist on cheek, stares, eyes widen",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "a246001a": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "fixes hair, then rolls eyes up",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "3892feb3": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "finger on chin, pouts, looks aside",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "0769a7d7": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw drops, covers mouth, eyes wide",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "806a904e": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "eyes wide, mouth open, then squints",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "0afe8b40": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "smirks, glances aside, smiles",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "e4ea44ae": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "mouth held open, eyes look down",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "c7aa27af": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "hand on cheek, smiles in sunglasses",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "453d242d": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw dropped, eyes wide",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "0338e7b9": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "hand on head, stares over glasses",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "aef7fa8d": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw dropped, hand raised",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "45555716": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "points finger, smirks, then smiles",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "1e8c41f4": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "smirks, side eye, shy smile",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "4ecf2fc6": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "hand up, gasps, covers mouth",
+  "from": "wide:tips-list",
+  "checked": "eye"
+ },
+ "fc26ce77": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw dropped, hand across face",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "c440d364": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw dropped, then covers mouth",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "4d54d879": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "fingers on lips, squints",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "58cb7c21": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "gasps smiling, covers mouth",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "674dc4b7": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw dropped, side eye, covers mouth",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "9c8e43e3": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "looks down, eyes widen, jaw drops",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "8cfd49b9": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "mouth open smiling, covers mouth",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "8490d879": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "lip gloss at lips, scowls",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "7e903412": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "mouth in an O, hand rising",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "8a87c952": {
+  "emotion": "Excited",
+  "gender": "woman",
+  "does": "hand over mouth, then open-mouth gasp",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "61a19e0e": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand on head, mouth open, eyes wide",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "61699541": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw drops, then cringing smile",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "8667ee19": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "hand over mouth, then hands on cheek",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "3b56f459": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "looks down, then covers mouth",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "dff8aa52": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "eyes wide, then jaw drops",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "d424f1f0": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "squints, side eye, hand to chin",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "ba8c41dc": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "touches cheek, frowns, looks aside",
+  "from": "wide:routine",
+  "checked": "eye"
+ },
+ "bc869b85": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "hand on forehead, squints, tight-lipped grimace",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "96ab176e": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw dropped, hand raised toward mouth",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "87206bfe": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide, smiles",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "e3dc42ee": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "hand over mouth, stares at camera",
+  "from": "wide:testimonial",
+  "checked": "eye"
+ },
+ "50d38357": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "wide eyes at phone, then pouty frown",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "003256f2": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "smiles, then covers mouth laughing",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "facbc8af": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "sleeve at chin, side eye, grins",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "5d638eba": {
+  "emotion": "Crying",
+  "gender": "woman",
+  "does": "sobs, covers mouth, gets out of bed",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "ddaad1fa": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "finger on lip, eyes wide, looks away",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "49007cd3": {
+  "emotion": "Disgust",
+  "gender": "woman",
+  "does": "squints on sand, covers mouth",
+  "from": "wide:vlog",
+  "checked": "eye"
+ },
+ "0530d223": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "gasps, then hand on cheek, smiles",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "eb04268c": {
+  "emotion": "Excited",
+  "gender": "woman",
+  "does": "covers mouth, jaw drops, big laugh",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "db739999": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "mouth open, then lips pressed, eye roll",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "657aa6c3": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "smirks, side eye, tilts head",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "04c96fa9": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "smirks, then fist over mouth",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "220f3ccf": {
+  "emotion": "Disgust",
+  "gender": "woman",
+  "does": "squints, frowns, pulls back",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "ab61cfca": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "pouts, lies head down sadly",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "8c861922": {
+  "emotion": "Surprise",
+  "gender": "woman",
+  "does": "fist then hand over mouth",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "38db8840": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "hand on cheek, pouts, then smiles",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "e537cc79": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "hand at mouth, gasps, squints",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "0079c605": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, eyes dart sideways",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "13480a29": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "smirks, tilts head at camera",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "4a5e5fce": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, then jaw drops",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "7fd83249": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "smiles, raises finger, winks",
+  "from": "wide:tips-list",
+  "checked": "eye"
+ },
+ "9197f46e": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand on forehead, eyes wide, jaw drops",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "68dad70b": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "tight frown, eyes dart sideways",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "67d978f1": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "smiles aside, then hand over mouth",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "ccad6434": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "covers mouth, giggles, eyes smiling",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "822bc471": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "lies in bed, smirks, winks",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "e9a14547": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "rests head on hand, sad smile",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "4eda0764": {
+  "emotion": "Excited",
+  "gender": "woman",
+  "does": "mouth wide open, then fist over mouth",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "e9021d08": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "hand on head, pouts, covers face",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "c551e7ba": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "finger on lip, side eye, squints",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "18e639f8": {
+  "emotion": "Bored",
+  "gender": "woman",
+  "does": "head on hand, stares, looks away",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "20cb783c": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "looks down, then jaw drops",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "8b4f8bf0": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "hand on chin, eye roll, side eye",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "80207eef": {
+  "emotion": "Shock",
+  "gender": "man",
+  "does": "fist over mouth, eyes wide",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "73fed798": {
+  "emotion": "Surprise",
+  "gender": "man",
+  "does": "fist over mouth, looks down",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "48c1c777": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide, leans in",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "743b17d7": {
+  "emotion": "Surprise",
+  "gender": "man",
+  "does": "fist over mouth, stares at camera",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "f5cf8dd7": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "fist under chin, stares, frowns",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "a1c55b77": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "hand on cheek, looks up, smirks",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "c496a81a": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "hand on forehead, eyes shut, grimace",
+  "from": "wide:testimonial",
+  "checked": "eye"
+ },
+ "e385cbcf": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "lies on pillow, sad eyes down",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "e0bb5f61": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "holds candy bar, frowns sadly",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "23afa010": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "head on hand, tired stare",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "4c45abb2": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw dropped, eyes wide, looks around",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "df03f926": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "side eye, lips pressed",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "06c82313": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw dropped, hand on head, eyes wide",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "925d1296": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "eyes wide, looks aside, then gasps",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "c9a5627f": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "eyes wide, then hand over mouth",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "d2ea096a": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, looks around",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "c67ef502": {
+  "emotion": "Excited",
+  "gender": "woman",
+  "does": "smirks, covers mouth, then gasps",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "cebe1405": {
+  "emotion": "Surprise",
+  "gender": "man",
+  "does": "fist over mouth, then points at camera",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "8e3074ba": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps at phone, looks up wide-eyed",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "c9553e20": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "eats a chip, scowls confused",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "4c0ee8dc": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "squints in car, then smiles",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "1e46ff3b": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide",
+  "from": "wide:testimonial",
+  "checked": "eye"
+ },
+ "715c6547": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "tilted stare, slow smirk",
+  "from": "wide:pov",
+  "checked": "eye"
+ },
+ "126af6f8": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "eyes wide, covers mouth, jaw drops",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "abee3fda": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "covers mouth giggling, then beams",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "82eb806f": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "looks down, then gasps at camera",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "0310eaa4": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "eats a bite, scowls, chews",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "6f232af3": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "eats off fork, scrunches face",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "daf12ed3": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw dropped, eyes wide, looks aside",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "d47f1a8d": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "gasps at phone, looks up shocked",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "372d1829": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "sad pout, then breaks into smile",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "faf9f3e0": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "frowns, rolls eyes, hand in hair",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "6aef7872": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "cheek on hand, smiles, tilts",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "3ee1da6b": {
+  "emotion": "Bored",
+  "gender": "woman",
+  "does": "cheek on fist, pouts, stares",
+  "from": "wide:before-after",
+  "checked": "eye"
+ },
+ "9336ce89": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, hair towel on",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "440a19bf": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "squints, side eye, blank stare",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "ae403c0d": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "rubs eyes, then stares wide-eyed",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "ed27a341": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "looks away, hand on forehead",
+  "from": "wide:testimonial",
+  "checked": "eye"
+ },
+ "ccbc97a2": {
+  "emotion": "Surprise",
+  "gender": "man",
+  "does": "fist over mouth, then points at camera",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "b3537139": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "suspicious stare, then covers mouth",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "d8b18547": {
+  "emotion": "Surprise",
+  "gender": "man",
+  "does": "fist over mouth, leans in",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "ab328b9c": {
+  "emotion": "Bored",
+  "gender": "woman",
+  "does": "head on hand, rolls eyes",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "85f9eb77": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw dropped, eyes wide, looks around",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "531da685": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "frowns, squints, side eye",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "0d7ca39b": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "eats a chip, scowls, looks aside",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "d129b5b5": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "pouts in car, then covers mouth",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "d89831d6": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "chin on hand, smiles softly",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "1ef40a6f": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "looks down, then jaw drops",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "ace37cdb": {
+  "emotion": "Happy",
+  "gender": "woman",
+  "does": "hand over mouth, then cheek, melts",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "0bdc50e5": {
+  "emotion": "Bored",
+  "gender": "woman",
+  "does": "chin on fist, looks up, sighs",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "ced5c3b9": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "finger on chin, pouts, shrugs",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "c078c2ef": {
+  "emotion": "Embarrassed",
+  "gender": "woman",
+  "does": "smirks, covers mouth, looks up",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "44206c46": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "hand on cheek, then covers laugh",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "ca805fe5": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "squints, rolls eyes, blinks slow",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "c8327ee2": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand on forehead, then covers mouth",
+  "from": "wide:review",
+  "checked": "eye"
+ },
+ "69b763d9": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "laughs wide, then grins",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "4e5dd55a": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "jaw dropped, eyes wide, looks aside",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "e1aa197a": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "covers mouth, eyes dart sideways",
+  "from": "wide:aesthetic-showcase",
+  "checked": "eye"
+ },
+ "7d5d4679": {
+  "emotion": "Confused",
+  "gender": "man",
+  "does": "pulls off sunglasses, frowns at camera",
+  "from": "reaction",
+  "checked": "eye"
+ },
+ "c339343b": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "chin on fist, flat stare",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "ceb3ca78": {
+  "emotion": "Laugh",
+  "gender": "woman",
+  "does": "looks aside, breaks into laugh",
+  "from": "wide:storytime",
+  "checked": "eye"
+ },
+ "e40e826d": {
+  "emotion": "Shock",
+  "gender": "woman",
+  "does": "hand over mouth, eyes wide",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "03b3dc2f": {
+  "emotion": "Confused",
+  "gender": "woman",
+  "does": "looks off to side, puzzled",
+  "from": "wide:tutorial",
+  "checked": "eye"
+ },
+ "4cf325cc": {
+  "emotion": "Annoyed",
+  "gender": "woman",
+  "does": "fist on mouth, leans into camera",
+  "from": "wide:trend",
+  "checked": "eye"
+ },
+ "084f8f1f": {
+  "emotion": "Scared",
+  "gender": "woman",
+  "does": "finger on lip, eyes wide, looks down",
+  "from": "wide:POV",
+  "checked": "eye"
+ },
+ "d5d885fd": {
+  "emotion": "Sad",
+  "gender": "woman",
+  "does": "head on hand, looks down sadly",
+  "from": "wide:POV",
+  "checked": "eye"
+ }
+}

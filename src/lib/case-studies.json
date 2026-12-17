@@ -1,0 +1,14 @@
+{
+  "note": "Other people's results with VolumeReel, shown as cards in the 'Plus, a few case studies.' carousel. Add a tweet only with its real link and numbers copied exactly from the post. image = a file in public/examples/cases/ (optional). Empty list = no tweet card on the page.",
+  "tweets": [
+    {
+      "url": "https://x.com/Dubibubiii/status/2130484499872096561",
+      "name": "Dubibubi",
+      "handle": "Dubibubiii",
+      "avatar": "/examples/cases/dubibubi-avatar.jpg",
+      "text": "I’ve been using volumereel for last couple days and you can literally see the spike in viewership since when I started using it lol\n\nThe haters are straight bullsh*tting haha",
+      "image": "/examples/cases/dubibubi-views.jpg",
+      "date": "Dec 8, 2026"
+    }
+  ]
+}

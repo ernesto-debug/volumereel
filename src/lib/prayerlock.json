@@ -1,0 +1,40 @@
+{
+  "checked": "2026-11-30",
+  "revenue_month": 150000,
+  "pages": 2,
+  "videos": 227,
+  "views": 8745940,
+  "over_1m": 3,
+  "posts": [
+    {
+      "img": "/examples/prayerlock/1.jpg",
+      "views": 2365292,
+      "creator": "ashley.prayerlock",
+      "url": "https://www.tiktok.com/@ashley.prayerlock/video/7553804956835269901"
+    },
+    {
+      "img": "/examples/prayerlock/2.jpg",
+      "views": 1352188,
+      "creator": "sofia.prayerlock",
+      "url": "https://www.tiktok.com/@sofia.prayerlock/video/7543797007886912823"
+    },
+    {
+      "img": "/examples/prayerlock/3.jpg",
+      "views": 1106025,
+      "creator": "sofia.prayerlock",
+      "url": "https://www.tiktok.com/@sofia.prayerlock/video/7534160374258519309"
+    },
+    {
+      "img": "/examples/prayerlock/4.jpg",
+      "views": 793483,
+      "creator": "sofia.prayerlock",
+      "url": "https://www.tiktok.com/@sofia.prayerlock/video/7533016969923104013"
+    },
+    {
+      "img": "/examples/prayerlock/5.jpg",
+      "views": 780104,
+      "creator": "sofia.prayerlock",
+      "url": "https://www.tiktok.com/@sofia.prayerlock/video/7553446042243484942"
+    }
+  ]
+}

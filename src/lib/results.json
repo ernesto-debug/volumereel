@@ -1,0 +1,51 @@
+{
+ "stats": {
+  "videos": 3503,
+  "apps": 206,
+  "views": 137335788
+ },
+ "posts": [
+  {
+   "img": "/results/r1.jpg",
+   "app": "Pingo AI",
+   "views": 3232253,
+   "url": "https://www.tiktok.com/@chinesemercy/video/7613576420748463378",
+   "platform": "tiktok"
+  },
+  {
+   "img": "/results/r2.jpg",
+   "app": "Dupe.com",
+   "views": 2746698,
+   "url": "https://www.tiktok.com/@isabella.budgetfinds/video/7579005753420254494",
+   "platform": "tiktok"
+  },
+  {
+   "img": "/results/r3.jpg",
+   "app": "Couple360",
+   "views": 2194491,
+   "url": "https://www.tiktok.com/@juanycande_/video/7610299134683237650",
+   "platform": "tiktok"
+  },
+  {
+   "img": "/results/r4.jpg",
+   "app": "Musa",
+   "views": 1866832,
+   "url": "https://www.tiktok.com/@shays.pregnancy/video/7646606925823495437",
+   "platform": "tiktok"
+  },
+  {
+   "img": "/results/r5.jpg",
+   "app": "Pingo AI",
+   "views": 1551139,
+   "url": "https://www.instagram.com/reel/DX5RX5ygJkA/",
+   "platform": "instagram"
+  },
+  {
+   "img": "/results/r6.jpg",
+   "app": "Airlearn",
+   "views": 1272074,
+   "url": "https://www.tiktok.com/@manuslearningpath/video/7650147419123879201",
+   "platform": "tiktok"
+  }
+ ]
+}

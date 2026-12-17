@@ -1,0 +1,17 @@
+# The Vercel CLI reads this file INSTEAD of .gitignore, so everything that must
+# stay off the deploy is listed here too.
+/node_modules
+/.next
+/out
+/build
+/coverage
+.env*
+.vercel
+.DS_Store
+*.pem
+*.tsbuildinfo
+next-env.d.ts
+data-import/
+# The clean originals go to the private Blob store (scripts/upload-originals.mjs), never into a deploy.
+/private
+/work-example

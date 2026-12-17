@@ -1,0 +1,116 @@
+{
+ "Bump - hang with friends IRL": {
+  "revenue": 100000,
+  "source": null,
+  "checked": "2026-12",
+  "note": "Owner's figure (Dec 1 2026): $100K/mo. Trackers disagree: Sensor Tower iOS under $5K, AppGoblin Android $100K+."
+ },
+ "Praktika – AI Language Tutor": {
+  "revenue": 4583333,
+  "source": "https://www.arr.club/signal/praktika-hit-55m-arr-profitable",
+  "checked": "2026-11",
+  "note": "Founder post: $55M ARR, divided by 12. Was $1M in the apps table."
+ },
+ "nomadtable: travel friends": {
+  "revenue": 140000,
+  "source": "https://www.starterstory.com/businesses/nomadtable/revenue",
+  "checked": "2026-09",
+  "note": "Founder on a podcast, Sep 2026: 140K MRR. Was missing."
+ },
+ "Erly: Wake Up Early": {
+  "revenue": null,
+  "source": null,
+  "checked": "2026-12",
+  "note": "Sources disagree badly: a Jul 2026 case study with the founder says over $50K a month (superframeworks.com/case-study/erly), Sensor Tower shows under $5K on iOS. No number shown."
+ },
+ "Hevy - Workout Tracker Gym Log": {
+  "revenue": 1000000,
+  "source": "https://app.sensortower.com/overview/1458862350",
+  "checked": "2026-12",
+  "note": "Sensor Tower public page: $1M to $10M last month on iOS (lower bound used), Adapty also says about $1M. Was $600K."
+ },
+ "ChatOn AI - Chat Bot Assistant": {
+  "revenue": 2000000,
+  "source": "https://appsprint.app/chaton-ai-chat-bot-assistant-monthly-downloads",
+  "checked": "2026-12",
+  "note": "AppSprint $2M/mo App Store (checked Oct 2026) and ScreensDesign $2.7M/mo both fall inside Sensor Tower bucket $1m-$10m; Adapty $1M (floor). Used the lower of the two point estimates."
+ },
+ "status - sims but social media": {
+  "revenue": 1700000,
+  "source": "https://screensdesign.com/discover/apps/status-sims-but-social-media/",
+  "checked": "2026-12",
+  "note": "ScreensDesign $1.7M/mo falls inside Sensor Tower bucket $1m-$10m; Adapty and App Launchpad show $1M (floor). An older newsletter cited $200K/mo."
+ },
+ "Roamy: Save Spot & Plan Trips": {
+  "revenue": 49600,
+  "source": "https://screensdesign.com/apps/roamy-save-spot-plan-trips/",
+  "checked": "2026-12",
+  "note": "App Store id 6748781672 (now \"Rhyme - Itinerary Planner\", LOGOS STUDIO INC.). ScreensDesign $49.6k/mo sits at the top of Sensor Tower bucket $5k-$50k; Adapty shows $50K. Estimates only, no founder number."
+ },
+ "Zest: Meal Planner & Helper": {
+  "revenue": 16300,
+  "source": "https://screensdesign.com/apps/zest-cooking/",
+  "checked": "2026-12",
+  "note": "App Store id 1595938390 (Culi, Inc.). ScreensDesign $16.3k/mo falls inside Sensor Tower bucket $5k-$50k. Adapty shows $5K (bucket floor)."
+ },
+ "Amora: A Hint of Your Soulmate": {
+  "revenue": 38700,
+  "source": "https://screensdesign.com/discover/apps/amora-a-hint-of-your-soulmate/",
+  "checked": "2026-12",
+  "note": "ScreensDesign $38.7K/mo falls inside Sensor Tower bucket $5k-$50k. Adapty/App Launchpad show the $5K floor."
+ },
+ "Foodvisor - AI Calorie Counter": {
+  "revenue": 1400000,
+  "source": "https://screensdesign.com/apps/foodvisor-calorie-counter/",
+  "checked": "2026-12",
+  "note": "App Store id 1064020872. ScreensDesign $1.4M/mo falls inside Sensor Tower bucket $1m-$10m; Adapty $1M (floor)."
+ },
+ "Musa: Period & Self-Care Pet": {
+  "revenue": 151900,
+  "source": "https://screensdesign.com/discover/apps/musa-period-pregnancy/",
+  "checked": "2026-12",
+  "note": "Re-check, was $50K: now higher. ScreensDesign $151.9K/mo falls inside Sensor Tower bucket $100k-$500k. Adapty still shows $50K (older bucket)."
+ },
+ "NGL: ask me anything": {
+  "revenue": 498300,
+  "source": "https://screensdesign.com/apps/ngl-ask-me-anything/",
+  "checked": "2026-12",
+  "note": "Re-check, was $600K: sources point a bit lower. ScreensDesign $498.3k/mo is inside Sensor Tower bucket $100k-$500k; AppGoblin $200K+, Adapty/App Launchpad $100K (floor). $600K is above the Sensor Tower bucket."
+ },
+ "Lively - Period Tracker, Cycle": {
+  "revenue": 715700,
+  "source": "https://screensdesign.com/apps/lively-cycle-period-tracker/",
+  "checked": "2026-12",
+  "note": "Re-check, was $400K: now higher. id 6447674634 = \"Lively - Period Tracker, Cycle\" (Lively Cycle, LLC). ScreensDesign $715.7k/mo falls inside Sensor Tower bucket $500k-$1m; Adapty $500K (floor)."
+ },
+ "Candle: Couples & Relationship": {
+  "revenue": 86000,
+  "source": "https://screensdesign.com/apps/candle-couples-relationship/",
+  "checked": "2026-12",
+  "note": "Re-check, was $100K: roughly holds. ScreensDesign $86k/mo falls inside Sensor Tower bucket $50k-$100k; Adapty/App Launchpad $50K (floor)."
+ },
+ "Widgetable: Besties & Couples": {
+  "revenue": 126000,
+  "source": "https://screensdesign.com/apps/widgetable-besties-couples/",
+  "checked": "2026-12",
+  "note": "Re-check, was $100K: holds. ScreensDesign $126k/mo falls inside Sensor Tower bucket $100k-$500k; Adapty/App Launchpad $100K (floor)."
+ },
+ "Couple Joy - Relationship App": {
+  "revenue": 203100,
+  "source": "https://screensdesign.com/apps/couple-joy-relationship-app/",
+  "checked": "2026-12",
+  "note": "Re-check, was $200K: holds. ScreensDesign $203.1k/mo falls inside Sensor Tower bucket $100k-$500k; Adapty/App Launchpad $100K (floor)."
+ },
+ "Focus Town: Study With Friends": {
+  "revenue": 91100,
+  "source": "https://screensdesign.com/apps/focustown-pomodoro-timer/",
+  "checked": "2026-12",
+  "note": "Re-check, was $50K: now higher. ScreensDesign $91.1K/mo (search snippet earlier showed $65K); Adapty $50K (Sensor Tower floor, i.e. $50k-$100k bucket); AppGoblin $10K+. Sensor Tower direct: $50k-$100k."
+ },
+ "GoTall - Height Predictor": {
+  "revenue": null,
+  "source": null,
+  "checked": "2026-12",
+  "note": "The apps table had $20K. Every public source read on Dec 1 says under $5K a month, so no number is shown."
+ }
+}

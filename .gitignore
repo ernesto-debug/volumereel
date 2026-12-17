@@ -1,0 +1,17 @@
+/node_modules/
+/.next/
+/out/
+/build/
+/coverage/
+.env*
+!.env.example
+.vercel/
+*.pem
+*.tsbuildinfo
+next-env.d.ts
+__pycache__/
+*.py[cod]
+.DS_Store
+/private/
+/work-example/
+/data-import/

@@ -1,0 +1,11 @@
+{
+  "note": "Owner's own case study: his new app's TikTok pages in ViewTrack (stealth: never name the app or its pages on the site). screenshotViews = exactly what public/examples/my-app/post-viewtrack.jpg shows (all 18 pages, all posts, Dec 11 2026). Per-clip views = that post's views at the ViewTrack sync of 2026-12-10T22:40Z, before any ads ran on the pages.",
+  "screenshotViews": "534.6K",
+  "clipsCounted": "Dec 10",
+  "clips": [
+    { "id": "daniela-tired-626", "views": 11607 },
+    { "id": "daniela-tired-639", "views": 7166 },
+    { "id": "ivy-sad-615", "views": 5806 },
+    { "id": "skylar-tired-647", "views": 5423 }
+  ]
+}
